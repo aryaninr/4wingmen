@@ -130,7 +130,7 @@
 
     // ================= 3. VEKTOR LAB WEBGL CURVED-GALLERY DESIGNS HUB =================
     (function initVektorLab() {
-      const DESIGNS = [{"code": "NEW DROP", "title": "New Drop \u2014 Striped Polo Editorial", "desc": "Clean studio apparel drop visual pairing bold crimson display typography with a suspended orange-and-cream striped rugby polo on warm alabaster.", "img": "/assets/images/design-13.952159fb72.webp"}, {"code": "ARYAN 08", "title": "Aryan (08) \u2014 A Man of Beautiful Unrest", "desc": "High-contrast crimson and monochrome editorial portrait poster crafted in Bettiah, Bihar with towering condensed typography and magenta accent band.", "img": "/assets/images/design-14.3cbe193d95.webp"}, {"code": "UTD FC!", "title": "United FC! \u2014 Football Editorial Poster", "desc": "Expressive crimson script lockup and vibrant sports photography celebrating matchday energy and brotherhood in FC Barcelona colors.", "img": "/assets/images/design-15.a5a1d591ab.webp"}, {"code": "BROSKI'S", "title": "The Broski's \u2014 The Bro's United Presents", "desc": "Cinematic editorial poster layering monumental crimson display typography behind dual-subject foreground framing.", "img": "/assets/images/design-16.de78f667db.webp"}, {"code": "Z121 INV", "title": "Zero 121 \u2014 Studio Inauguration Invite", "desc": "Luxury ceremonial invitation featuring a burgundy satin ribbon, golden shears, and custom architectural sketch of Zero 121 Car Detailing Studio.", "img": "/assets/images/design-17.5d3c3a4eaf.webp"}, {"code": "Z121 BLK", "title": "Zero 121 \u2014 Grand Inauguration (Obsidian)", "desc": "Pitch-black automotive launch poster spotlighting a sleek hypercar silhouette, glowing LED signature, and razor-thin crimson vertical axis.", "img": "/assets/images/design-18.9580a31548.webp"}, {"code": "Z121 WAX", "title": "Zero 121 \u2014 Grand Inauguration (Alabaster)", "desc": "Editorial luxury invitation pairing textured cream stock, embossed 121 burgundy wax seal, and classic italic serif typography for Bettiah's new automotive studio.", "img": "/assets/images/design-19.0515260d67.webp"}, {"code": "Z121 CRD", "title": "Zero 121 Studio \u2014 F1 Flame Business Card", "desc": "Front-and-back F1-inspired visiting card for Zero 121 Studio featuring flame graphics, service iconography, and scannable QR code.", "img": "/assets/images/design-20.793d2de0a9.webp"}];
+      const DESIGNS = [{"code": "NEW DROP", "title": "New Drop \u2014 Striped Polo Editorial", "desc": "Clean studio apparel drop visual pairing bold crimson display typography with a suspended orange-and-cream striped rugby polo on warm alabaster.", "img": "/assets/images/design-13.952159fb72.webp"}, {"code": "ARYAN 08", "title": "Aryan (08) \u2014 A Man of Beautiful Unrest", "desc": "High-contrast crimson and monochrome editorial portrait poster crafted in Bettiah, Bihar with towering condensed typography and magenta accent band.", "img": "/assets/images/design-14.3cbe193d95.webp"}, {"code": "UTD FC!", "title": "United FC! \u2014 Football Editorial Poster", "desc": "Expressive crimson script lockup and vibrant sports photography celebrating matchday energy and brotherhood in FC Barcelona colors.", "img": "/assets/images/design-15.a5a1d591ab.webp"}, {"code": "BROSKI'S", "title": "The Broski's \u2014 The Bro's United Presents", "desc": "Cinematic editorial poster layering monumental crimson display typography behind dual-subject foreground framing.", "img": "/assets/images/design-16.de78f667db.webp"}, {"code": "STUDIO INV", "title": "Studio \u2014 Studio Inauguration Invite", "desc": "Luxury ceremonial invitation featuring a burgundy satin ribbon, golden shears, and custom architectural sketch of Automotive Studio.", "img": "/assets/images/design-17.5d3c3a4eaf.webp"}, {"code": "STUDIO BLK", "title": "Studio \u2014 Grand Inauguration (Obsidian)", "desc": "Pitch-black automotive launch poster spotlighting a sleek hypercar silhouette, glowing LED signature, and razor-thin crimson vertical axis.", "img": "/assets/images/design-18.9580a31548.webp"}, {"code": "STUDIO WAX", "title": "Studio \u2014 Grand Inauguration (Alabaster)", "desc": "Editorial luxury invitation pairing textured cream stock, embossed 121 burgundy wax seal, and classic italic serif typography for Bettiah's new automotive studio.", "img": "/assets/images/design-19.0515260d67.webp"}, {"code": "STUDIO CRD", "title": "Studio Studio \u2014 F1 Flame Business Card", "desc": "Front-and-back F1-inspired visiting card for Studio Studio featuring flame graphics, service iconography, and scannable QR code.", "img": "/assets/images/design-20.793d2de0a9.webp"}];
       window.__4WM_DESIGNS = DESIGNS;
       const section = document.getElementById('designs-lab');
       const canvas = document.getElementById('vlCanvas');
@@ -949,12 +949,12 @@
 
 (function () {
 'use strict';
-const MEMBER_ORDER = ['aryan', 'ayush', 'saad', 'zaid'];
+const MEMBER_ORDER = ['aryan', 'ayush', 'amrit', 'satoshi'];
 const MEMBER_META = {
 aryan: { name: 'Aryan Singh', short: 'Aryan', role: 'TECH OFFICER · WEB, SEO & DIGITAL SYSTEMS', heroIdx: '0', services: ['Landing Page / Full Frontend Website', 'Local SEO, GEO, AEO & NFC Reputation', 'Interactive 3D Flipbook / AR Menu'] },
-ayush: { name: 'The Ayush', short: 'Ayush', role: 'DESIGNER · REELS STRATEGY & ANALYSIS', heroIdx: '3', services: ['Posters & Designs', 'Social Media Management & Growth Strategy'] },
-saad:  { name: 'Saad Gani', short: 'Gani', role: 'THE EDITOR · REELS & VIDEO PRODUCTION', heroIdx: '2', services: ['8 Reels Monthly Package', '12 Reels + 2 Structured Meta Ads', 'AI-Powered Commercial & Brand Film'] },
-zaid:  { name: 'Zaid Ahmad', short: 'Zaid', role: 'BUSINESS STRATEGY · ANALYTICS & MEETINGS', heroIdx: '1', services: ['Social Media Management & Growth Strategy', '12 Reels + 2 Structured Meta Ads'] }
+ayush: { name: 'The Ayush', short: 'Ayush', role: 'DESIGNER · REELS STRATEGY & ANALYSIS', heroIdx: '1', services: ['Posters & Designs', 'Social Media Management & Growth Strategy'] },
+amrit: { name: 'Amrit', short: 'Amrit', role: 'THE EDITOR · REELS & VIDEO PRODUCTION', heroIdx: '2', services: ['8 Reels Monthly Package', '12 Reels + 2 Structured Meta Ads', 'AI-Powered Commercial & Brand Film'] },
+satoshi: { name: 'Satoshi', short: 'Satoshi', role: 'FOURTH MEMBER · MASCOT · AI OPERATOR', heroIdx: '3', services: ['Social Media Management & Growth Strategy', 'Local SEO, GEO, AEO & NFC Reputation'] }
 };
 const REDUCED_MOTION = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function fireSparks(x, y, color) {
@@ -1337,17 +1337,17 @@ gaugeSVG(100, 'Best Practices', 'Zero Bloat · Clean DOM') +
 '<button type="button" class="ar-nfc-card" id="arNfcCard" aria-label="Tap NFC Card to simulate mobile action">' +
 '<div class="ar-nfc-glare" aria-hidden="true"></div>' +
 '<div class="ar-nfc-top"><span class="ar-nfc-chip" aria-hidden="true"></span><span id="arNfcTag">F1 EDITION · NTAG215</span><span style="color:#4F6BFF;">)))</span></div>' +
-'<div class="ar-nfc-mid"><strong id="arNfcBrand">ZERO 121</strong><span id="arNfcSub">CAR DETAILING STUDIO · 11 SERVICES</span></div>' +
+'<div class="ar-nfc-mid"><strong id="arNfcBrand">STUDIO</strong><span id="arNfcSub">CAR DETAILING STUDIO · 11 SERVICES</span></div>' +
 '<div class="ar-nfc-foot"><span id="arNfcUid">UID 04:A9:1F:8C:12:10</span><span style="color:#4F6BFF;">TAP CARD ↗</span></div>' +
 '</button>' +
 '</div>' +
 '<div class="ar-nfc-console">' +
 '<div class="ar-nfc-bar">' +
 '<span class="ar-nfc-status" id="arNfcStatus"><i></i> READY · 13.56 MHz</span>' +
-'<div class="ar-chips"><button type="button" class="ar-chip is-active" data-nfc-preset="zero121">ZERO 121</button><button type="button" class="ar-chip" data-nfc-preset="4wm">4 Wing Men</button></div>' +
+'<div class="ar-chips"><button type="button" class="ar-chip is-active" data-nfc-preset="studio">STUDIO</button><button type="button" class="ar-chip" data-nfc-preset="4wm">4 Wing Men</button></div>' +
 '</div>' +
 '<div class="ar-nfc-sheet">' +
-'<div class="ar-nfc-meta"><span id="arNfcUri">NDEF URI → zero121.in/card</span><code id="arNfcMs" style="color:#4F6BFF;">14 ms</code></div>' +
+'<div class="ar-nfc-meta"><span id="arNfcUri">NDEF URI → studio.in/card</span><code id="arNfcMs" style="color:#4F6BFF;">14 ms</code></div>' +
 '<ul class="ar-nfc-acts" id="arNfcActs"></ul>' +
 '</div>' +
 '<button type="button" class="ar-nfc-btn" id="arNfcTrigger"><span>Simulate Physical NFC Tap</span><span>↗</span></button>' +
@@ -1362,10 +1362,10 @@ gaugeSVG(100, 'Best Practices', 'Zero Bloat · Clean DOM') +
 '<div class="ar-chips" role="group"><button type="button" class="ar-chip is-active" data-ar-filter="all">All (4)</button><button type="button" class="ar-chip" data-ar-filter="web">Web</button><button type="button" class="ar-chip" data-ar-filter="seo">SEO / AEO</button><button type="button" class="ar-chip" data-ar-filter="nfc">Flipbook &amp; QR</button></div>' +
 '</div>' +
 '<div class="ar-bento-12">' +
-'<article class="ar-card ar-b-wide m-spot m-spot-border" data-ar-cat="web seo nfc"><div class="ar-card-top"><span>01 // WEB ARCHITECTURE</span><span style="color:#86EFAC;">PROD · LIVE</span></div><h3>ZERO 121 &amp; 4 Wing Men Studio</h3><p>11-service interactive automotive detailing storefront &amp; agency flagship engineered for sub-second paint, Finish Studio flows, and instant WhatsApp conversion.</p><div class="ar-spec-pills"><span>11 Detailing Flows</span><span>7-Section Site</span><span>SPA Hash Router</span><span>4WM Studio</span></div></article>' +
+'<article class="ar-card ar-b-wide m-spot m-spot-border" data-ar-cat="web seo nfc"><div class="ar-card-top"><span>01 // WEB ARCHITECTURE</span><span style="color:#86EFAC;">PROD · LIVE</span></div><h3>STUDIO &amp; 4 Wing Men Studio</h3><p>11-service interactive automotive detailing storefront &amp; agency flagship engineered for sub-second paint, Finish Studio flows, and instant WhatsApp conversion.</p><div class="ar-spec-pills"><span>11 Detailing Flows</span><span>7-Section Site</span><span>SPA Hash Router</span><span>4WM Studio</span></div></article>' +
 '<article class="ar-card ar-b-narrow m-spot m-spot-border" data-ar-cat="seo"><div class="ar-card-top"><span>02 // LOCAL SEO · GEO · AEO</span><span>GBP + SCHEMA</span></div><h3>Discovery &amp; AI Answer Engine</h3><p>Google Business Profile velocity, JSON-LD local schema, and AI-overview citation architecture.</p><div class="ar-spark"><svg viewBox="0 0 180 42" fill="none" aria-hidden="true"><path d="M2 37 L26 33 L50 35 L74 24 L98 25 L122 15 L146 11 L178 3" stroke="#4F6BFF" stroke-width="2" stroke-linecap="round"/><path d="M2 37 L26 33 L50 35 L74 24 L98 25 L122 15 L146 11 L178 3 V42 H2 Z" fill="rgba(79,107,255,0.18)"/></svg><div class="ar-spark-row"><span><b>GBP</b> Map Pack</span><span><b>AEO</b> JSON-LD</span><span><b>GEO</b> Entity Graph</span></div></div></article>' +
 '<article class="ar-card ar-b-narrow m-spot m-spot-border" data-ar-cat="nfc"><div class="ar-card-top"><span>03 // 3D DIGITAL FLIPBOOK</span><span>BRINDAVANWALA</span></div><h3>Brindavanwala 3D Flipbook</h3><p>Zero-app, tactile 3D page-turn restaurant menu built for instant mobile QR scanning.</p><button type="button" class="ar-mini-book" id="arMiniBook" aria-label="Flip Brindavanwala mini catalog"><span class="ar-mb-base"><span>SPREAD 02 // MENU</span><small style="color:#7D95FF;">BRINDAVANWALA PURE VEG</small></span><span class="ar-mb-leaf"><span>COVER 01 // 3D BOOK</span><small>CLICK TO FLIP ↻</small></span></button></article>' +
-'<article class="ar-card ar-b-wide m-spot m-spot-border" data-ar-cat="web nfc"><div class="ar-card-top"><span>04 // LIVE QR PORTAL + AI WORKFLOW</span><span style="color:#86EFAC;">RIGID FITNESS CLUB</span></div><h3>QR Feedback Portal &amp; AI Triage</h3><p>Floor-mounted QR web portal capturing member complaints and routing AI-classified summaries straight to management.</p><div class="ar-qr-pipe"><div class="ar-qr-steps"><span class="ar-qr-st is-done" data-qr-st="0">01 QR Scan</span><span>→</span><span class="ar-qr-st" data-qr-st="1">02 AI Classify</span><span>→</span><span class="ar-qr-st" data-qr-st="2">03 Owner Alert</span></div><button type="button" class="ar-qr-run" id="arQrRun">Test Dispatch</button></div><div class="ar-qr-log" id="arQrLog">LOG: Portal active · Tap "Test Dispatch" to simulate floor QR scan.</div></article>' +
+'<article class="ar-card ar-b-wide m-spot m-spot-border" data-ar-cat="web nfc"><div class="ar-card-top"><span>04 // LIVE QR PORTAL + AI WORKFLOW</span><span style="color:#86EFAC;">FITNESS FITNESS CLUB</span></div><h3>QR Feedback Portal &amp; AI Triage</h3><p>Floor-mounted QR web portal capturing member complaints and routing AI-classified summaries straight to management.</p><div class="ar-qr-pipe"><div class="ar-qr-steps"><span class="ar-qr-st is-done" data-qr-st="0">01 QR Scan</span><span>→</span><span class="ar-qr-st" data-qr-st="1">02 AI Classify</span><span>→</span><span class="ar-qr-st" data-qr-st="2">03 Owner Alert</span></div><button type="button" class="ar-qr-run" id="arQrRun">Test Dispatch</button></div><div class="ar-qr-log" id="arQrLog">LOG: Portal active · Tap "Test Dispatch" to simulate floor QR scan.</div></article>' +
 '</div>' +
 '<div class="m-dock"><span class="m-dock-item">' + svgIcon('codeMark') + ' Next.js</span><span class="m-dock-item">' + svgIcon('codeMark') + ' React</span><span class="m-dock-item">' + svgIcon('codeMark') + ' TypeScript</span><span class="m-dock-item">' + svgIcon('codeMark') + ' Tailwind CSS</span><span class="m-dock-item">' + svgIcon('globe') + ' Cloudflare</span><span class="m-dock-item">' + svgIcon('terminal') + ' Vercel</span><span class="m-dock-item">' + svgIcon('cpu') + ' Supabase</span></div>' +
 '</div>' +
@@ -1421,7 +1421,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('ayush') +
 '</div>' +
 '<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;">' +
 '<button type="button" class="m-btn-shimmer" data-brief-for="ayush">' + svgIcon('palette') + ' Commission Design &amp; Strategy ' + svgIcon('arrowUpRight') + '</button>' +
-'<a href="#/saad" style="color:#ff9b92;font-family:\'JetBrains Mono\',monospace;font-size:0.76rem;text-decoration:none;">Next Wing Man: Saad Gani →</a>' +
+'<a href="#/amrit" style="color:#ff9b92;font-family:\'JetBrains Mono\',monospace;font-size:0.76rem;text-decoration:none;">Next Wing Man: Amrit →</a>' +
 '</div>' +
 '</div>' +
 '<div class="ay-pantone-card m-reveal">' +
@@ -1435,7 +1435,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('ayush') +
 '<svg viewBox="0 0 1440 72" preserveAspectRatio="none">' +
 '<defs><path id="ayCurvePath" d="M -80,54 Q 720,4 1520,54" /></defs>' +
 '<text fill="rgba(245,241,232,0.58)" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="4">' +
-'<textPath id="ayCurveText" href="#ayCurvePath" startOffset="0%">POSTER SYSTEMS ✦ REELS HOOKS ✦ ZERO 121 ✦ RIGID FITNESS ✦ VANAKAM DOSA ✦ STREETWEAR DROPS ✦ PRINT &amp; MERCH ✦ 4 WING MEN DESIGNS LAB ✦ POSTER SYSTEMS ✦ REELS HOOKS ✦ ZERO 121 ✦</textPath>' +
+'<textPath id="ayCurveText" href="#ayCurvePath" startOffset="0%">POSTER SYSTEMS ✦ REELS HOOKS ✦ STUDIO ✦ FITNESS FITNESS ✦ F&B ✦ STREETWEAR DROPS ✦ PRINT &amp; MERCH ✦ 4 WING MEN DESIGNS LAB ✦ POSTER SYSTEMS ✦ REELS HOOKS ✦ STUDIO ✦</textPath>' +
 '</text>' +
 '</svg>' +
 '</div>' +
@@ -1509,12 +1509,12 @@ Array.from({ length: 15 }, (_, i) => '<span class="ay-rpm-led" data-led="' + i +
 '<span>TIMING TOWER // DESIGNS LAB</span><span>S1 · S2 · S3</span>' +
 '</div>' +
 '<div class="ay-f1-tower" id="ayF1Tower">' +
-'<div class="ay-f1-row is-active" data-f1-lap="0"><strong style="color:#E63B2E;">P1</strong><span>ZERO 121 F1</span><span class="ay-tyre-dot" style="color:#EF4444;width:20px;height:20px;">S</span><span class="ay-sec-pill p">0.8s</span><span class="ay-sec-pill p">98%</span><span class="ay-sec-pill g">CMYK</span></div>' +
+'<div class="ay-f1-row is-active" data-f1-lap="0"><strong style="color:#E63B2E;">P1</strong><span>STUDIO F1</span><span class="ay-tyre-dot" style="color:#EF4444;width:20px;height:20px;">S</span><span class="ay-sec-pill p">0.8s</span><span class="ay-sec-pill p">98%</span><span class="ay-sec-pill g">CMYK</span></div>' +
 '<div class="ay-f1-row" data-f1-lap="1"><strong>P2</strong><span>NEW DROP</span><span class="ay-tyre-dot" style="color:#EF4444;width:20px;height:20px;">S</span><span class="ay-sec-pill p">0.9s</span><span class="ay-sec-pill g">94%</span><span class="ay-sec-pill g">4:5</span></div>' +
 '<div class="ay-f1-row" data-f1-lap="2"><strong>P3</strong><span>UTD FC!</span><span class="ay-tyre-dot" style="color:#FACC15;width:20px;height:20px;">M</span><span class="ay-sec-pill g">1.1s</span><span class="ay-sec-pill p">96%</span><span class="ay-sec-pill y">GRID</span></div>' +
 '<div class="ay-f1-row" data-f1-lap="3"><strong>P4</strong><span>ARYAN 08</span><span class="ay-tyre-dot" style="color:#F5F1E8;width:20px;height:20px;">H</span><span class="ay-sec-pill g">1.2s</span><span class="ay-sec-pill g">92%</span><span class="ay-sec-pill p">PRINT</span></div>' +
 '</div>' +
-'<div class="ay-f1-radio" id="ayF1Radio">PIT RADIO → AYUSH: ZERO 121 F1 card locked on Soft compound — maximum red-on-obsidian contrast for instant 0.8s focal grab.</div>' +
+'<div class="ay-f1-radio" id="ayF1Radio">PIT RADIO → AYUSH: STUDIO F1 card locked on Soft compound — maximum red-on-obsidian contrast for instant 0.8s focal grab.</div>' +
 '</div>' +
 '</div>' +
 '</div>' +
@@ -1551,13 +1551,13 @@ Array.from({ length: 15 }, (_, i) => '<span class="ay-rpm-led" data-led="' + i +
 '</div>' +
 '</section>';
 }
-function buildSaadHTML(media) {
+function buildAmritHTML(media) {
 const waveBars = Array.from({ length: 32 }, (_, i) => '<span class="sd-wave-bar" style="--i:' + i + ';--h:' + (0.28 + Math.abs(Math.sin(i * 0.65)) * 0.72).toFixed(2) + '"></span>').join('');
 const reels = media.reels.length ? media.reels : [
-{ id: 0, src: '', title: 'ZERO 121 PPF Showcase', tag: 'AUTOMOTIVE REEL' },
-{ id: 1, src: '', title: 'RIGID GTA VI Launch', tag: 'AI + MOTION EDIT' },
-{ id: 2, src: '', title: 'Vanakam Dosa Story', tag: 'F&B CINEMATIC' },
-{ id: 3, src: '', title: 'Lakmé Campus Cut', tag: 'BEAUTY EDITORIAL' }
+{ id: 0, src: '', title: 'STUDIO PPF Showcase', tag: 'AUTOMOTIVE REEL' },
+{ id: 1, src: '', title: 'FITNESS GTA VI Launch', tag: 'AI + MOTION EDIT' },
+{ id: 2, src: '', title: 'F&B Story', tag: 'F&B CINEMATIC' },
+{ id: 3, src: '', title: 'Beauty Campus Cut', tag: 'BEAUTY EDITORIAL' }
 ];
 const slidesHTML = reels.map((r, i) =>
 '<div class="sd-reel-slide' + (i === 0 ? ' is-center' : '') + '" data-sd-slide="' + i + '">' +
@@ -1565,17 +1565,17 @@ const slidesHTML = reels.map((r, i) =>
 '<div class="sd-slide-cap"><strong>' + r.title + '</strong><span>' + r.tag + '</span></div>' +
 '</div>'
 ).join('');
-return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('saad') +
+return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('amrit') +
 '<section class="sd-hero"><div class="m-wrap sd-hero-grid">' +
 '<div class="m-reveal">' +
 '<div class="sd-rec-row"><span class="sd-rec-dot"></span><span style="color:#E63B2E;font-weight:600;">REC // NLE SUITE</span><span class="sd-tc-shimmer">00:00:03:14 · HOOK LOCK</span></div>' +
-'<h1 class="m-sr-only">Saad Gani — The Editor, Reels and Video Production at 4 Wing Men</h1>' +
+'<h1 class="m-sr-only">Amrit — The Editor, Reels and Video Production at 4 Wing Men</h1>' +
 '<div class="sd-flap-board" id="sdFlapBoard" aria-hidden="true"></div>' +
 '<p style="color:rgba(245,243,238,0.78);font-size:1rem;line-height:1.62;max-width:58ch;margin:0 0 18px;">I cut every Reel that leaves 4 Wing Men — frame-accurate hooks, beat-locked pacing, layered sound design, and seamless loop endings built to hold attention past the three-second cliff.</p>' +
 '<div class="sd-wave-box" id="sdWaveBox"><button type="button" class="sd-wave-toggle" id="sdWaveToggle" aria-label="Toggle sound wave animation">' + svgIcon('pause') + '</button><div class="sd-wave-bars" aria-hidden="true">' + waveBars + '</div><span class="m-mono" style="font-size:0.68rem;color:rgba(245,243,238,0.6);">A1 · SFX BED</span></div>' +
-'<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;"><button type="button" class="m-btn-shimmer" data-brief-for="saad">' + svgIcon('scissors') + ' Book a Reels Edit Sprint ' + svgIcon('arrowUpRight') + '</button><a href="#/zaid" style="color:#ff8e85;font-family:\'JetBrains Mono\',monospace;font-size:0.76rem;text-decoration:none;">Next Wing Man: Zaid Ahmad →</a></div>' +
+'<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;"><button type="button" class="m-btn-shimmer" data-brief-for="amrit">' + svgIcon('scissors') + ' Book a Reels Edit Sprint ' + svgIcon('arrowUpRight') + '</button><a href="#/satoshi" style="color:#ff8e85;font-family:\'JetBrains Mono\',monospace;font-size:0.76rem;text-decoration:none;">Next Wing Man: Satoshi →</a></div>' +
 '</div>' +
-'<div class="sd-portrait-frame m-reveal"><img src="' + media.portraits.saad + '" alt="Saad Gani — The Editor, 4 Wing Men" /><div class="sd-portrait-hud"><div style="display:flex;justify-content:space-between;"><span>CAM A · 60FPS</span><span style="color:#E63B2E;">● LIVE</span></div><div style="display:flex;justify-content:space-between;"><span>SAAD GANI</span><span>4WM // EDIT</span></div></div></div>' +
+'<div class="sd-portrait-frame m-reveal"><div class="amrit-photo-empty" aria-label="Amrit photo coming soon">AMRIT</div><div class="sd-portrait-hud"><div style="display:flex;justify-content:space-between;"><span>CAM A · 60FPS</span><span style="color:#E63B2E;">● LIVE</span></div><div style="display:flex;justify-content:space-between;"><span>AMRIT</span><span>4WM // EDIT</span></div></div></div>' +
 '</div></section>' +
 '<section class="sd-sec"><div class="m-wrap">' +
 '<div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;margin-bottom:14px;"><div><span class="m-mono" style="font-size:0.72rem;color:#E63B2E;letter-spacing:0.08em;">V1 // CURVED 9:16 REELS CAROUSEL</span><h2 style="margin:4px 0 0;font-size:clamp(1.6rem,3vw,2.3rem);">Live Cutting-Room Showreel</h2></div><span class="m-mono" style="font-size:0.7rem;color:rgba(245,243,238,0.58);">SINGLE ACTIVE DECODER · CLICK CONTROLS</span></div>' +
@@ -1594,14 +1594,14 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('saad') +
 '<div class="sd-gz-lane" style="top:16%;"></div>' +
 '<div class="sd-gz-lane" style="top:56%;"></div>' +
 '<div class="sd-gz-slot" data-gz-tl="0" style="left:9.5%;top:18.5%;"><div class="sd-gz-block" data-gz-block="0"><div class="sd-gz-tile t1"><div class="sd-gz-tile-inner">★<br>HOOK</div></div></div></div>' +
-'<div class="sd-gz-slot" data-gz-tl="1" style="left:22.9%;top:58.5%;"><div class="sd-gz-block" data-gz-block="1"><div class="sd-gz-tile t2"><div class="sd-gz-tile-inner">saad<br>cuts</div></div></div></div>' +
+'<div class="sd-gz-slot" data-gz-tl="1" style="left:22.9%;top:58.5%;"><div class="sd-gz-block" data-gz-block="1"><div class="sd-gz-tile t2"><div class="sd-gz-tile-inner">amrit<br>cuts</div></div></div></div>' +
 '<div class="sd-gz-slot" data-gz-tl="2" style="left:34.1%;top:18.5%;"><div class="sd-gz-block" data-gz-block="2"><div class="sd-gz-tile t3"><div class="sd-gz-tile-inner">SFX<br>128</div></div></div></div>' +
 '<div class="sd-gz-slot" data-gz-tl="3" style="left:50.6%;top:58.5%;"><div class="sd-gz-block" data-gz-block="3"><div class="sd-gz-tile t4"><div class="sd-gz-tile-inner">JUST<br>EDIT</div></div></div></div>' +
 '<div class="sd-gz-slot" data-gz-tl="4" style="left:66.2%;top:18.5%;"><div class="sd-gz-block" data-gz-block="4"><div class="sd-gz-tile t5"><div class="sd-gz-tile-inner">MOTION<br>LOOP</div></div></div></div>' +
 '<div class="sd-gz-playhead" id="sdGzPlayhead"><span class="sd-gz-tc" id="sdGzTc">00:02.40</span></div>' +
 '</div>' +
 '<div class="sd-gz-statement" id="sdGzStatement">' +
-'<h2>Saad <span class="sd-gz-inline-slot" data-gz-inline="0"></span> edits every <span class="sd-gz-inline-slot" data-gz-inline="1"></span> frame where<br>brands turn <span class="sd-gz-inline-slot" data-gz-inline="2"></span> raw clips into <span class="sd-gz-inline-slot" data-gz-inline="3"></span> viral<br>scroll-stoppers <span class="sd-gz-inline-slot" data-gz-inline="4"></span> right on timeline.</h2>' +
+'<h2>Amrit <span class="sd-gz-inline-slot" data-gz-inline="0"></span> edits every <span class="sd-gz-inline-slot" data-gz-inline="1"></span> frame where<br>brands turn <span class="sd-gz-inline-slot" data-gz-inline="2"></span> raw clips into <span class="sd-gz-inline-slot" data-gz-inline="3"></span> viral<br>scroll-stoppers <span class="sd-gz-inline-slot" data-gz-inline="4"></span> right on timeline.</h2>' +
 '</div>' +
 '</div></section>' +
 '<section class="sd-sec"><div class="m-wrap">' +
@@ -1609,7 +1609,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('saad') +
 '<div class="sd-axis-grid">' +
 '<article class="sd-pace-card m-spot m-spot-border"><span>00:00 — 00:02 // PATTERN INTERRUPT</span><h3>Visual &amp; Motion Hook Lock</h3><p>Immediate camera movement, kinetic typography, or contrast shift on frame 1 so viewers never swipe past the opening beat.</p></article>' +
 '<article class="sd-pace-card m-spot m-spot-border"><span>00:02 — 00:08 // MICRO-CUT CADENCE</span><h3>Beat-Synced J &amp; L Cuts</h3><p>Audio leads picture by 4–6 frames to keep narrative momentum invisible while cutting dead air to zero.</p></article>' +
-'<article class="sd-pace-card m-spot m-spot-border"><span>00:08 — 00:20 // SOUND DESIGN</span><h3>Layered Risers, Whooshes &amp; Foley</h3><p>Tactile sub-hits, engine revs (ZERO 121), gym iron clanks (RIGID), and sizzle foley (Vanakam) that make edits feel physical.</p></article>' +
+'<article class="sd-pace-card m-spot m-spot-border"><span>00:08 — 00:20 // SOUND DESIGN</span><h3>Layered Risers, Whooshes &amp; Foley</h3><p>Tactile sub-hits, engine revs (STUDIO), gym iron clanks (FITNESS), and sizzle foley (F&B) that make edits feel physical.</p></article>' +
 '<article class="sd-pace-card m-spot m-spot-border"><span>00:20+ // LOOP ENGINEERING</span><h3>Color LUT Polish &amp; Seamless Loop</h3><p>Consistent cinema grade paired with a rhythmic audio/visual bridge back to frame 1 to boost replays and watch time.</p></article>' +
 '</div>' +
 '</div></section>' +
@@ -1623,13 +1623,13 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('saad') +
 '<div class="m-dock"><span class="m-dock-item">' + svgIcon('film') + ' Premiere Pro</span><span class="m-dock-item">' + svgIcon('scissors') + ' After Effects</span><span class="m-dock-item">' + svgIcon('film') + ' DaVinci Resolve</span><span class="m-dock-item">' + svgIcon('film') + ' Audition</span><span class="m-dock-item">' + svgIcon('layers') + ' Blender</span><span class="m-dock-item">' + svgIcon('play') + ' YouTube &amp; Reels</span></div>' +
 '</div></section>';
 }
-function buildZaidHTML(media) {
-return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('zaid') +
+function buildSatoshiHTML(media) {
+return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('satoshi') +
 '<section class="zd-hero">' +
 '<div class="m-wrap zd-hero-grid">' +
 '<div class="m-reveal">' +
 '<div class="zd-status-bar"><span class="zd-em-dot"></span><span style="color:#10B981;font-weight:600;">STRATEGY COMMAND // BOARDROOM LIVE</span><span class="sd-tc-shimmer">ANALYTICS · FUNNELS · CLIENT MEETINGS</span></div>' +
-'<h1 class="zd-h1"><span class="zd-shiny">Zaid Ahmad</span></h1>' +
+'<h1 class="zd-h1"><span class="zd-shiny">Satoshi</span></h1>' +
 '<div class="zd-kpi-strip">' +
 '<div class="zd-mini-kpi"><span>Brief Turnaround</span><strong class="m-tabular" data-countup="24" data-suffix="h">24h</strong><span style="color:#10B981;">Operating SLA</span></div>' +
 '<div class="zd-mini-kpi"><span>Service Pillars</span><strong class="m-tabular" data-countup="3">3</strong><span style="color:#7D95FF;">Tech · Content · Creative</span></div>' +
@@ -1637,21 +1637,21 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('zaid') +
 '<div class="zd-mini-kpi"><span>Reporting</span><strong class="m-tabular" data-countup="100" data-suffix="%">100%</strong><span style="color:#10B981;">Direct Founder Access</span></div>' +
 '</div>' +
 '<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;">' +
-'<button type="button" class="m-btn-gold" data-brief-for="zaid">' + svgIcon('calendar') + ' Book 30-Min Strategy Call ' + svgIcon('arrowUpRight') + '</button>' +
+'<button type="button" class="m-btn-gold" data-brief-for="satoshi">' + svgIcon('calendar') + ' Book a Growth Call ' + svgIcon('arrowUpRight') + '</button>' +
 '<a href="#/aryan" style="color:#EED174;font-family:\'JetBrains Mono\',monospace;font-size:0.76rem;text-decoration:none;">Next Wing Man: Aryan Singh →</a>' +
 '</div>' +
 '</div>' +
 '<div class="zd-portrait m-reveal">' +
-'<img src="' + media.portraits.zaid + '" alt="Zaid Ahmad — Business Strategy & Analytics, 4 Wing Men" />' +
-'<div class="zd-portrait-hud"><div style="display:flex;justify-content:space-between;"><span>EXEC // 4WM-02</span><span style="color:#10B981;">● OPEN</span></div><div style="display:flex;justify-content:space-between;"><span>ZAID AHMAD</span><span>STRATEGY LEAD</span></div></div>' +
+'<img src="' + media.portraits.satoshi + '" alt="Satoshi — Business Strategy & Analytics, 4 Wing Men" />' +
+'<div class="zd-portrait-hud"><div style="display:flex;justify-content:space-between;"><span>EXEC // 4WM-02</span><span style="color:#10B981;">● OPEN</span></div><div style="display:flex;justify-content:space-between;"><span>SATOSHI</span><span>AI OPERATOR · MASCOT</span></div></div>' +
 '</div>' +
 '</div>' +
 '</section>' +
 '<section class="zsc-sec">' +
 '<div class="m-wrap">' +
-'<div class="zsc-shell" id="zaidStrategyCmd">' +
+'<div class="zsc-shell" id="satoshiStrategyCmd">' +
 '<div class="zsc-top">' +
-'<div><span class="m-mono" style="font-size:0.68rem;color:#D4AF37;letter-spacing:0.12em;">00 // BOARDROOM STRATEGY COMMAND · LIVE SPRINT BLUEPRINT</span><h2 style="margin:5px 0 4px;font-size:clamp(1.5rem,2.8vw,2.15rem);">Simulate Your 90-Day Growth Architecture</h2><p style="margin:0;font-size:0.86rem;color:rgba(242,244,248,0.68);max-width:64ch;">Select your vertical and primary objective to preview Zaid’s 30/60/90-day roadmap, pillar allocation, meeting cadence, and 4 Wing Men squad handoff.</p></div>' +
+'<div><span class="m-mono" style="font-size:0.68rem;color:#D4AF37;letter-spacing:0.12em;">00 // BOARDROOM STRATEGY COMMAND · LIVE SPRINT BLUEPRINT</span><h2 style="margin:5px 0 4px;font-size:clamp(1.5rem,2.8vw,2.15rem);">Simulate Your 90-Day Growth Architecture</h2><p style="margin:0;font-size:0.86rem;color:rgba(242,244,248,0.68);max-width:64ch;">Select your vertical and primary objective to preview Satoshi’s 30/60/90-day growth roadmap, pillar allocation, meeting cadence, and 4 Wing Men squad handoff.</p></div>' +
 '<span class="zd-badge">OPERATIONAL BLUEPRINT</span>' +
 '</div>' +
 '<div class="zsc-controls">' +
@@ -1684,7 +1684,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('zaid') +
 '<article class="zsc-card m-spot m-spot-border">' +
 '<div class="zsc-top"><span class="m-mono" style="font-size:0.66rem;color:rgba(242,244,248,0.58);">WING MEN SQUAD HANDOFF</span><span class="zd-badge">ALLOCATION · 100%</span></div>' +
 '<div class="zsc-stage">' +
-'<div class="zsc-hub"><span class="m-mono" style="font-size:0.58rem;color:#D4AF37;">STRATEGY LEAD</span><strong style="display:block;font-size:0.95rem;margin:3px 0;">Zaid Ahmad</strong><span style="font-size:0.66rem;color:rgba(242,244,248,0.62);">3 Execution Pods</span></div>' +
+'<div class="zsc-hub"><span class="m-mono" style="font-size:0.58rem;color:#D4AF37;">AI OPERATOR · MASCOT</span><strong style="display:block;font-size:0.95rem;margin:3px 0;">Satoshi</strong><span style="font-size:0.66rem;color:rgba(242,244,248,0.62);">3 Execution Pods</span></div>' +
 '<svg class="zsc-conn" viewBox="0 0 100 204" preserveAspectRatio="none" aria-hidden="true">' +
 '<defs><linearGradient id="zscGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#D4AF37"/><stop offset="100%" stop-color="#1B3BF5"/></linearGradient></defs>' +
 '<path class="zsc-pbase" d="M 0 102 C 44 102, 44 30, 100 30"/><path class="zsc-pbase" d="M 0 102 L 100 102"/><path class="zsc-pbase" d="M 0 102 C 44 102, 44 174, 100 174"/>' +
@@ -1692,7 +1692,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('zaid') +
 '</svg>' +
 '<div class="zsc-pods">' +
 '<div class="zsc-pod"><div class="zsc-prow"><span>Tech &amp; Web (Aryan)</span><span class="m-mono" id="zscPctT" style="color:#D4AF37;">35%</span></div><div class="zsc-btrack"><div class="zsc-bfill" id="zscBarT" style="background:linear-gradient(90deg,#1B3BF5,#5B7BFF);"></div></div><p id="zscBrfT" style="margin:0;font-size:0.72rem;color:rgba(242,244,248,0.66);"></p></div>' +
-'<div class="zsc-pod"><div class="zsc-prow"><span>Reels &amp; Ads (Saad)</span><span class="m-mono" id="zscPctC" style="color:#D4AF37;">40%</span></div><div class="zsc-btrack"><div class="zsc-bfill" id="zscBarC" style="background:linear-gradient(90deg,#B88E1E,#E7C864);"></div></div><p id="zscBrfC" style="margin:0;font-size:0.72rem;color:rgba(242,244,248,0.66);"></p></div>' +
+'<div class="zsc-pod"><div class="zsc-prow"><span>Reels &amp; Ads (Amrit)</span><span class="m-mono" id="zscPctC" style="color:#D4AF37;">40%</span></div><div class="zsc-btrack"><div class="zsc-bfill" id="zscBarC" style="background:linear-gradient(90deg,#B88E1E,#E7C864);"></div></div><p id="zscBrfC" style="margin:0;font-size:0.72rem;color:rgba(242,244,248,0.66);"></p></div>' +
 '<div class="zsc-pod"><div class="zsc-prow"><span>Creative &amp; Design (Ayush)</span><span class="m-mono" id="zscPctD" style="color:#D4AF37;">25%</span></div><div class="zsc-btrack"><div class="zsc-bfill" id="zscBarD" style="background:linear-gradient(90deg,#3B82F6,#93C5FD);"></div></div><p id="zscBrfD" style="margin:0;font-size:0.72rem;color:rgba(242,244,248,0.66);"></p></div>' +
 '</div>' +
 '</div>' +
@@ -1716,7 +1716,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('zaid') +
 '<button type="button" class="zd-tab" data-zd-funnel="2">Brand Authority</button>' +
 '</div>' +
 '<svg class="zd-funnel-svg" id="zdFunnelSvg" viewBox="0 0 600 250" role="img" aria-label="4-Stage Conversion Funnel Infographic"></svg>' +
-'<div class="zd-lever-bar" id="zdFunnelLever">LEVER // Click or hover any funnel stage to inspect Zaid\'s primary conversion fix.</div>' +
+'<div class="zd-lever-bar" id="zdFunnelLever">LEVER // Click or hover any funnel stage to inspect Satoshi\'s primary conversion fix.</div>' +
 '</article>' +
 '<article class="zd-chart-card m-spot m-spot-border">' +
 '<div class="zd-chart-head">' +
@@ -1724,7 +1724,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('zaid') +
 '<span class="zd-badge">SCOPE TELEMETRY</span>' +
 '</div>' +
 '<div class="zd-tabs" style="margin-bottom:14px;">' +
-'<button type="button" class="zd-tab is-active" data-zd-donut="0">Auto (ZERO 121)</button>' +
+'<button type="button" class="zd-tab is-active" data-zd-donut="0">Auto (STUDIO)</button>' +
 '<button type="button" class="zd-tab" data-zd-donut="1">Gym &amp; Academy</button>' +
 '<button type="button" class="zd-tab" data-zd-donut="2">Local F&amp;B</button>' +
 '</div>' +
@@ -1753,7 +1753,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('zaid') +
 '<span class="zd-badge">REAL BETTIAH CLIENTS</span>' +
 '</div>' +
 '<div class="zd-matrix-rows" id="zdImpactRows"></div>' +
-'<div class="zd-lever-bar" id="zdImpactProof" style="margin-top:12px;">ZERO 121 // 6-pg strategy deck, F1 NFC cards, 11-service site, 12 Reels + 2 Ads, direct WhatsApp Quote funnel.</div>' +
+'<div class="zd-lever-bar" id="zdImpactProof" style="margin-top:12px;">STUDIO // 6-pg strategy deck, F1 NFC cards, 11-service site, 12 Reels + 2 Ads, direct WhatsApp Quote funnel.</div>' +
 '</article>' +
 '</div>' +
 '</div>' +
@@ -1837,9 +1837,9 @@ const nfcStage = root.querySelector('#arNfcStage'), nfcCard = root.querySelector
 const nfcStatus = root.querySelector('#arNfcStatus'), nfcActs = root.querySelector('#arNfcActs');
 const nfcUri = root.querySelector('#arNfcUri'), nfcMs = root.querySelector('#arNfcMs');
 const nfcPresets = {
-zero121: {
-brand: 'ZERO 121', sub: 'CAR DETAILING STUDIO · 11 SERVICES', tag: 'F1 EDITION · NTAG215', uid: 'UID 04:A9:1F:8C:12:10',
-uri: 'NDEF URI → zero121.in/card', ms: '14 ms',
+studio: {
+brand: 'STUDIO', sub: 'CAR DETAILING STUDIO · 11 SERVICES', tag: 'F1 EDITION · NTAG215', uid: 'UID 04:A9:1F:8C:12:10',
+uri: 'NDEF URI → studio.in/card', ms: '14 ms',
 acts: [['Book Ceramic / PPF Slot', '11 SERVICES'], ['Direct Google Review Link', 'GBP 5.0★'], ['Save Studio Contact (.vcf)', 'VCARD 4.0'], ['WhatsApp Detailing Desk', 'AUTO-PREFILL']]
 },
 '4wm': {
@@ -1848,10 +1848,10 @@ uri: 'NDEF URI → 4wingmen.in/#/aryan', ms: '11 ms',
 acts: [['Open Live Tech Portfolio', 'SPA ROUTE'], ['Launch Web / SEO Audit', 'AI WORKFLOW'], ['Save Aryan Singh (.vcf)', 'DIRECT LINE'], ['Book Discovery Sprint', 'CALENDAR']]
 }
 };
-let nfcCur = 'zero121';
+let nfcCur = 'studio';
 function tapNfc(presetKey) {
 if (presetKey) nfcCur = presetKey;
-const p = nfcPresets[nfcCur] || nfcPresets.zero121;
+const p = nfcPresets[nfcCur] || nfcPresets.studio;
 const bEl = root.querySelector('#arNfcBrand'), sEl = root.querySelector('#arNfcSub'), tEl = root.querySelector('#arNfcTag'), uEl = root.querySelector('#arNfcUid');
 if (bEl) bEl.textContent = p.brand; if (sEl) sEl.textContent = p.sub; if (tEl) tEl.textContent = p.tag; if (uEl) uEl.textContent = p.uid;
 if (nfcStage) { nfcStage.classList.remove('is-tapped'); void nfcStage.offsetWidth; nfcStage.classList.add('is-tapped'); }
@@ -1859,7 +1859,7 @@ if (nfcStatus) { nfcStatus.classList.add('is-live'); nfcStatus.innerHTML = '<i><
 if (nfcUri) nfcUri.textContent = p.uri; if (nfcMs) nfcMs.textContent = p.ms;
 if (nfcActs) nfcActs.innerHTML = p.acts.map(([l, t]) => '<li><span>' + l + '</span><small>' + t + '</small></li>').join('');
 }
-tapNfc('zero121');
+tapNfc('studio');
 nfcCard?.addEventListener('click', (e) => { tapNfc(); fireSparks(e.clientX, e.clientY, '#4F6BFF'); }, { signal: sig });
 root.querySelector('#arNfcTrigger')?.addEventListener('click', (e) => { tapNfc(); fireSparks(e.clientX, e.clientY, '#4F6BFF'); }, { signal: sig });
 root.querySelectorAll('[data-nfc-preset]').forEach(btn => {
@@ -1893,7 +1893,7 @@ qrRun?.addEventListener('click', (e) => {
 fireSparks(e.clientX, e.clientY, '#22C55E');
 const sts = root.querySelectorAll('[data-qr-st]');
 sts.forEach((s, i) => s.classList.toggle('is-done', i === 0));
-if (qrLog) qrLog.textContent = 'LOG: [01] Floor QR scanned (RIGID Zone B)...';
+if (qrLog) qrLog.textContent = 'LOG: [01] Floor QR scanned (FITNESS Zone B)...';
 setTimeout(() => { if (sig.aborted) return; sts[1]?.classList.add('is-done'); if (qrLog) qrLog.textContent = 'LOG: [02] AI classified priority: Equipment Maintenance...'; }, 240);
 setTimeout(() => { if (sig.aborted) return; sts[2]?.classList.add('is-done'); if (qrLog) qrLog.textContent = 'LOG: [03] Owner WhatsApp alert dispatched · RESOLVED 0.8s.'; }, 520);
 }, { signal: sig });
@@ -1960,7 +1960,7 @@ const cmdOutputs = {
 whoami: '> aryan_singh // Tech Officer @ 4 Wing Men (Bettiah, Bihar)\n> role: Custom websites, SEO/GEO/AEO, NFC cards, 3D Flipbooks & AR systems\n> status: SHIPPING · 0 extra WebGL contexts',
 stack: '> frontend: Next.js, React, TypeScript, Tailwind, Three.js, Canvas 2D\n> infra: Cloudflare, Vercel, Supabase · single-file zero-bundler capability',
 seo: '> seo_protocol: Google Business Profile + Local Schema + GEO/AEO entity signals\n> goal: Rank in Google Maps & AI search answers (ChatGPT / Perplexity)',
-nfc: '> hardware: F1-style NFC tap cards & review standees (ZERO 121)\n> interactive: Browser-native 3D menus & QR portals (RIGID, Brindavanwala)',
+nfc: '> hardware: F1-style NFC tap cards & review standees (STUDIO)\n> interactive: Browser-native 3D menus & QR portals (FITNESS, Brindavanwala)',
 help: '> commands: whoami | stack | seo | nfc | inspect web | inspect seo | inspect nfc | clear'
 };
 function execCli(raw) {
@@ -2158,7 +2158,7 @@ fireSparks(e.clientX, e.clientY, '#E63B2E');
 }, { signal: sig });
 });
 const lapData = [
-{ tyre: 'soft', msg: 'PIT RADIO → AYUSH: ZERO 121 F1 card locked on Soft compound — maximum red-on-obsidian contrast for instant 0.8s focal grab.' },
+{ tyre: 'soft', msg: 'PIT RADIO → AYUSH: STUDIO F1 card locked on Soft compound — maximum red-on-obsidian contrast for instant 0.8s focal grab.' },
 { tyre: 'soft', msg: 'PIT RADIO → AYUSH: NEW DROP poster hitting Purple S1 — editorial polo crop stops feed scroll in under 0.9s.' },
 { tyre: 'med',  msg: 'PIT RADIO → AYUSH: UTD FC! running Medium compound — high-energy matchday typography with Purple S2 retention.' },
 { tyre: 'hard', msg: 'PIT RADIO → AYUSH: ARYAN 08 on Hard compound — monochrome print-press tonal depth built for long-term brand recall.' }
@@ -2191,8 +2191,8 @@ f1Raf = requestAnimationFrame(stepTrack);
 disposers.push(() => cancelAnimationFrame(f1Raf));
 }
 }
-if (slug === 'saad') {
-const flapWords = ['SAAD GANI', 'REELS EDITOR', 'SOUND DESIGN', 'MOTION CUTS'];
+if (slug === 'amrit') {
+const flapWords = ['AMRIT', 'REELS EDITOR', 'SOUND DESIGN', 'MOTION CUTS'];
 const board = root.querySelector('#sdFlapBoard'); let fwIdx = 0;
 function renderFlap(word, animate) {
 if (!board) return; board.innerHTML = '';
@@ -2320,7 +2320,7 @@ gzRaf = requestAnimationFrame(tickGz);
 disposers.push(() => cancelAnimationFrame(gzRaf));
 }
 }
-if (slug === 'zaid') {
+if (slug === 'satoshi') {
 const ZSC_DATA = {
 retail: {
 cadence: 'Weekly Storefront Audit + Bi-Weekly Sync',
@@ -2328,7 +2328,7 @@ agenda: 'Local search gap audit, high-margin SKU spotlight plan & showroom footf
 weights: { discovery: [35, 40, 25], leads: [40, 35, 25], authority: [25, 35, 40] },
 handoff: ['GBP optimization, local SEO/AEO pages & NFC review touchpoints.', 'Geo-targeted showroom Reels, seasonal offers & Meta local reach ads.', 'Interactive digital catalog flipbook & retail poster identity.'],
 phases: [
-{ t: 'Day 1–30: Local Footprint & Competitor Audit', tag: 'DIAGNOSTIC', d: 'Zaid maps local search gaps, benchmarks nearby showrooms, and fixes Google Business Profile & inquiry routing leaks before ad spend begins.', kpi: 'GBP discovery actions & baseline inquiries', meet: '60m Kickoff + Week 2 Sync' },
+{ t: 'Day 1–30: Local Footprint & Competitor Audit', tag: 'DIAGNOSTIC', d: 'Satoshi maps local search gaps, benchmarks nearby showrooms, and fixes Google Business Profile & inquiry routing leaks before ad spend begins.', kpi: 'GBP discovery actions & baseline inquiries', meet: '60m Kickoff + Week 2 Sync' },
 { t: 'Day 31–60: High-Intent Reels & Catalog Activation', tag: 'TRACTION', d: 'Launch structured Reel hooks paired with a mobile flipbook catalog so shoppers browse collections before stepping into the store.', kpi: 'Catalog dwell, DM/WhatsApp inquiries & retention', meet: 'Bi-Weekly 30m KPI Review' },
 { t: 'Day 61–90: Repeat Footfall & Review Flywheel', tag: 'SCALE', d: 'Double down on winning offer angles, automate post-visit NFC review capture, and lock the next-quarter seasonal campaign calendar.', kpi: 'Review velocity & cost-per-conversation', meet: 'Monthly Strategy Reset' }
 ]
@@ -2400,19 +2400,19 @@ renderZsc();
 }, { signal: sig }));
 const funnelData = [
 [
-{ lbl: '01 Local Reach', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // Geo-targeted 3s hook Reels + local creator collabs for Vanakam & Brindavanwala.' },
+{ lbl: '01 Local Reach', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // Geo-targeted 3s hook Reels + local creator collabs for F&B & Brindavanwala.' },
 { lbl: '02 Reel / Menu View', pct: 38, w: 280, col: '#3B5BFF', fix: 'FIX // Interactive 3D digital menu + crisp dish storytelling holds attention.' },
 { lbl: '03 Maps / Directions', pct: 14, w: 190, col: '#8C84D9', fix: 'FIX // Google Business Profile optimization + NFC tabletop review loops.' },
 { lbl: '04 In-Store Visit', pct: 6, w: 130, col: '#D4AF37', fix: 'FIX // Clear weekend offer hooks turning digital discovery into table footfall.' }
 ],
 [
-{ lbl: '01 Targeted Reach', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // High-gloss PPF & ceramic Reels filtered for local car owners (ZERO 121).' },
+{ lbl: '01 Targeted Reach', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // High-gloss PPF & ceramic Reels filtered for local car owners (STUDIO).' },
 { lbl: '02 Service Page Visit', pct: 24, w: 250, col: '#3B5BFF', fix: 'FIX // 11-service tiered landing page clarifies pricing & builds studio authority.' },
 { lbl: '03 WhatsApp Quote', pct: 9, w: 170, col: '#8C84D9', fix: 'FIX // 1-tap structured WhatsApp brief eliminates inquiry friction.' },
 { lbl: '04 Bay Booking', pct: 3.5, w: 120, col: '#D4AF37', fix: 'FIX // Same-day founder callback & transparent PPF inspection checklist.' }
 ],
 [
-{ lbl: '01 Local Discovery', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // Viral GTA VI-styled launch film + 12-Reel monthly engine (RIGID / Lakmé).' },
+{ lbl: '01 Local Discovery', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // Viral GTA VI-styled launch film + 12-Reel monthly engine (FITNESS / Beauty).' },
 { lbl: '02 Playbook Read', pct: 31, w: 270, col: '#3B5BFF', fix: 'FIX // 8-page interactive brand playbook builds instant category differentiation.' },
 { lbl: '03 Inquiry / Walk-In', pct: 12, w: 185, col: '#8C84D9', fix: 'FIX // Structured Meta lead-gen ads + direct WhatsApp trial pass.' },
 { lbl: '04 Enrollment', pct: 5, w: 128, col: '#D4AF37', fix: 'FIX // Live QR member feedback loop strengthens retention & referrals.' }
@@ -2526,9 +2526,9 @@ renderArea(btn.getAttribute('data-zd-vel'));
 }, { signal: sig });
 });
 const matrixData = [
-{ name: 'ZERO 121 Car Detailing', tag: 'AUTOMOTIVE', scores: [95, 90, 95, 90], proof: 'ZERO 121 // 6-pg strategy deck, F1 NFC cards, 11-service site, 12 Reels + 2 Ads, direct WhatsApp Quote funnel.' },
-{ name: 'RIGID Fitness Club', tag: 'FITNESS', scores: [90, 95, 65, 90], proof: 'RIGID FITNESS // 8-pg interactive brand playbook, GTA VI launch commercial, live QR complaint & feedback portal.' },
-{ name: 'Vanakam Dosa Cafe', tag: 'F&B', scores: [80, 90, 20, 65], proof: 'VANAKAM DOSA // 7-pg brand deck, 4-pillar 12-Reel strategy, AI dish commercials (Web/SEO intentionally deferred for Reels-first footfall).' },
+{ name: 'Automotive Detailing', tag: 'AUTOMOTIVE', scores: [95, 90, 95, 90], proof: 'STUDIO // 6-pg strategy deck, F1 NFC cards, 11-service site, 12 Reels + 2 Ads, direct WhatsApp Quote funnel.' },
+{ name: 'Fitness Club', tag: 'FITNESS', scores: [90, 95, 65, 90], proof: 'FITNESS FITNESS // 8-pg interactive brand playbook, GTA VI launch commercial, live QR complaint & feedback portal.' },
+{ name: 'F&B Cafe', tag: 'F&B', scores: [80, 90, 20, 65], proof: 'F&B // 7-pg brand deck, 4-pillar 12-Reel strategy, AI dish commercials (Web/SEO intentionally deferred for Reels-first footfall).' },
 { name: 'Brindavanwala Pure Veg', tag: 'HOSPITALITY', scores: [85, 55, 75, 85], proof: 'BRINDAVANWALA // Editorial menu transformed into a live hosted interactive 3D digital flipbook + Maps presence.' }
 ];
 const impactRows = root.querySelector('#zdImpactRows'), impactProof = root.querySelector('#zdImpactProof');
@@ -2554,7 +2554,7 @@ const callSteps = [
 { t: '00–05m // Business & Local Market Snapshot', chips: ['Current Revenue Bottleneck', 'Category Competitor Check', 'Target Customer Profile'] },
 { t: '05–15m // Funnel & Content Leak Teardown', chips: ['Instagram Grid & Hook Audit', 'Google Maps & SEO Check', 'Website / WhatsApp Friction'] },
 { t: '15–25m // 30/90-Day Growth Levers', chips: ['Priority Service Pillar Mix', '12-Reel + Meta Ads Blueprint', 'KPI & Review Cadence'] },
-{ t: '25–30m // Scope & Direct Maker Fit', chips: ['Written Brief within 24h', 'Aryan / Ayush / Saad Allocation', 'Sprint Kickoff Date'] }
+{ t: '25–30m // Scope & Direct Maker Fit', chips: ['Written Brief within 24h', 'Aryan / Ayush / Amrit Allocation', 'Sprint Kickoff Date'] }
 ];
 const callTitle = root.querySelector('#zdCallTitle'), callChips = root.querySelector('#zdCallChips');
 root.querySelectorAll('[data-zd-call]').forEach(seg => {
@@ -2578,7 +2578,7 @@ if (shouldPause) document.querySelectorAll('#hub-root video').forEach(v => { try
 function applyRoute() {
 if (!mediaCache) mediaCache = collectHubMedia();
 const raw = window.location.hash || '', lower = raw.toLowerCase();
-const m = lower.match(/^#\/(aryan|ayush|saad|zaid)(?:\/.*)?$/);
+const m = lower.match(/^#\/(aryan|ayush|amrit|satoshi)(?:\/.*)?$/);
 if (m) {
 const slug = m[1];
 if (document.documentElement.dataset.route !== 'member') savedHubScroll = window.scrollY || 0;
@@ -2590,8 +2590,8 @@ memberRoot.setAttribute('data-member', slug);
 memberRoot.hidden = false;
 if (slug === 'aryan') memberRoot.innerHTML = buildAryanHTML(mediaCache);
 else if (slug === 'ayush') memberRoot.innerHTML = buildAyushHTML(mediaCache);
-else if (slug === 'saad') memberRoot.innerHTML = buildSaadHTML(mediaCache);
-else if (slug === 'zaid') memberRoot.innerHTML = buildZaidHTML(mediaCache);
+else if (slug === 'amrit') memberRoot.innerHTML = buildAmritHTML(mediaCache);
+else if (slug === 'satoshi') memberRoot.innerHTML = buildSatoshiHTML(mediaCache);
 window.scrollTo({ top: 0, behavior: 'instant' });
 MemberFXManager.mount(slug, memberRoot, mediaCache);
 return;
