@@ -2262,3 +2262,5 @@ section[id] { scroll-margin-top: 84px; }
 .sat-laptop-base{height:14px;background:linear-gradient(180deg,#2a3350,#11172b);border-radius:0 0 14px 14px;margin:0 -3%}
 @media(max-width:640px){.sat-badge{left:3%;top:7.6rem;max-width:140px;padding:.55rem .7rem}.sat-dive-tag{top:4.4rem;font-size:1.1rem}.sat-dive-char{width:min(180px,56vw)}}
 @media(prefers-reduced-motion:reduce){.sat-laptop,.sat-dive-char{transition:none}}
+.satoshi-section .section-sub{color:rgba(242,244,248,.78)}
+.satoshi-section .btn-outline{color:#f2f4f8;border-color:rgba(255,255,255,.4)}
