@@ -1261,7 +1261,6 @@ gaugeSVG(100, 'Best Practices', 'Zero Bloat · Clean DOM') +
 '<article class="ar-card ar-b-narrow m-spot m-spot-border" data-ar-cat="nfc"><div class="ar-card-top"><span>03 // 3D DIGITAL FLIPBOOK</span><span>BRINDAVANWALA</span></div><h3>Brindavanwala 3D Flipbook</h3><p>Zero-app, tactile 3D page-turn restaurant menu built for instant mobile QR scanning.</p><button type="button" class="ar-mini-book" id="arMiniBook" aria-label="Flip Brindavanwala mini catalog"><span class="ar-mb-base"><span>SPREAD 02 // MENU</span><small style="color:#7D95FF;">BRINDAVANWALA PURE VEG</small></span><span class="ar-mb-leaf"><span>COVER 01 // 3D BOOK</span><small>CLICK TO FLIP ↻</small></span></button></article>' +
 '<article class="ar-card ar-b-wide m-spot m-spot-border" data-ar-cat="web nfc"><div class="ar-card-top"><span>04 // LIVE QR PORTAL + AI WORKFLOW</span><span style="color:#86EFAC;">FITNESS CLUB</span></div><h3>QR Feedback Portal &amp; AI Triage</h3><p>Floor-mounted QR web portal capturing member complaints and routing AI-classified summaries straight to management.</p><div class="ar-qr-pipe"><div class="ar-qr-steps"><span class="ar-qr-st is-done" data-qr-st="0">01 QR Scan</span><span>→</span><span class="ar-qr-st" data-qr-st="1">02 AI Classify</span><span>→</span><span class="ar-qr-st" data-qr-st="2">03 Owner Alert</span></div><button type="button" class="ar-qr-run" id="arQrRun">Test Dispatch</button></div><div class="ar-qr-log" id="arQrLog">LOG: Portal active · Tap "Test Dispatch" to simulate floor QR scan.</div></article>' +
 '</div>' +
-'<div class="m-dock"><span class="m-dock-item">' + svgIcon('codeMark') + ' Next.js</span><span class="m-dock-item">' + svgIcon('codeMark') + ' React</span><span class="m-dock-item">' + svgIcon('codeMark') + ' TypeScript</span><span class="m-dock-item">' + svgIcon('codeMark') + ' Tailwind CSS</span><span class="m-dock-item">' + svgIcon('globe') + ' Cloudflare</span><span class="m-dock-item">' + svgIcon('terminal') + ' Vercel</span><span class="m-dock-item">' + svgIcon('cpu') + ' Supabase</span></div>' +
 '</div>' +
 '</section>' +
 '</div>';
@@ -1441,7 +1440,6 @@ Array.from({ length: 15 }, (_, i) => '<span class="ay-rpm-led" data-led="' + i +
 '</div>' +
 '<div class="ay-wireframe-stage"><div class="ay-wire-box" id="ayWireBox" style="width:128px;height:160px;">4:5 SAFE</div></div>' +
 '</div>' +
-'<div class="m-dock"><span class="m-dock-item">' + svgIcon('layers') + ' Figma</span><span class="m-dock-item">' + svgIcon('palette') + ' Photoshop</span><span class="m-dock-item">' + svgIcon('palette') + ' Illustrator</span><span class="m-dock-item">' + svgIcon('layers') + ' Canva Pro</span><span class="m-dock-item">' + svgIcon('codeMark') + ' Framer</span><span class="m-dock-item">' + svgIcon('globe') + ' Instagram Insights</span></div>' +
 '</div>' +
 '</section>';
 }
@@ -1514,161 +1512,67 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('amrit') +
 '<div class="sd-track"><span class="sd-track-lbl">A1 // SFX</span><div class="sd-track-lane"><div class="sd-clip a1" style="flex:1">WHOOSH_SUB.wav</div><div class="sd-clip a1" style="flex:2.2">BEAT_BED_128BPM.wav</div><div class="sd-clip a1" style="flex:1.4">RISER_LOOP.wav</div></div></div>' +
 '<div class="sd-track"><span class="sd-track-lbl">FX // GRADE</span><div class="sd-track-lane"><div class="sd-clip fx" style="flex:1.8">4WM_FILMIC_LUT.cube</div><div class="sd-clip fx" style="flex:2.8">KINETIC_CAPTIONS + HALATION</div></div></div>' +
 '</div><p id="sdNleStatus" class="m-mono" style="margin:14px 0 0;font-size:0.72rem;color:#ff8e85;">PLAYHEAD READY · Tap any clip block above to inspect cut telemetry.</p></div>' +
-'<div class="m-dock"><span class="m-dock-item">' + svgIcon('film') + ' Premiere Pro</span><span class="m-dock-item">' + svgIcon('scissors') + ' After Effects</span><span class="m-dock-item">' + svgIcon('film') + ' DaVinci Resolve</span><span class="m-dock-item">' + svgIcon('film') + ' Audition</span><span class="m-dock-item">' + svgIcon('layers') + ' Blender</span><span class="m-dock-item">' + svgIcon('play') + ' YouTube &amp; Reels</span></div>' +
 '</div></section>';
+}
+
+function satChatHTML(avatar, id) {
+return '<div class="sat-chat" data-sat-chat>' +
+'<div class="sat-chat-head"><img src="' + avatar + '" alt="Satoshi avatar"><div><strong>Satoshi</strong><span><i></i> Online · replies instantly</span></div><a href="https://wa.me/916202858781?text=Hi%20Satoshi%2C%20I%20want%20a%20free%20mini-audit" target="_blank" rel="noopener">Continue on WhatsApp ↗</a></div>' +
+'<div class="sat-chat-log" data-sat-log aria-live="polite"></div>' +
+'<div class="sat-quick"><button type="button" data-sat-q="What services do you offer?">Services</button><button type="button" data-sat-q="What is the pilot price?">Pilot price</button><button type="button" data-sat-q="How does the process work?">Process</button><button type="button" data-sat-q="I want to book a call">Book a call</button></div>' +
+'<form class="sat-chat-form" data-sat-form><label class="sat-sr" for="satInput-' + id + '">Message Satoshi</label><input id="satInput-' + id + '" data-sat-input type="text" placeholder="Ask Satoshi anything…" autocomplete="off"><button type="submit" aria-label="Send message">➤</button></form>' +
+'<form class="sat-lead" data-sat-lead><strong>Start a brief</strong><input data-lead-name placeholder="Your name" aria-label="Your name"><input data-lead-biz placeholder="Business / brand" aria-label="Business or brand"><select data-lead-need aria-label="What do you need"><option>More customers</option><option>Reels &amp; content</option><option>Website</option><option>SEO / Google Maps</option><option>Meta Ads</option><option>Automation / WhatsApp bot</option></select><a data-lead-wa href="https://wa.me/916202858781" target="_blank" rel="noopener">Send brief on WhatsApp ↗</a></form></div>';
+}
+function satReply(q) {
+const s = q.toLowerCase();
+if (/price|cost|pilot|charge/.test(s)) return 'Start with a pilot at ₹14,999 — one focused sprint, real deliverables, no long lock-in. Retainers run ₹24,999–₹44,999/month depending on scope. Want me to qualify your brand for a pilot?';
+if (/service|offer|do you do|help/.test(s)) return '4 Wing Men does social media, Reels production, Meta Ads, websites, SEO/GEO/AEO, branding and AI automation — built for Bihar businesses and clothing brands. Which one is your bottleneck?';
+if (/process|how.*work|steps|start/.test(s)) return 'Simple: 1) free mini-audit of your brand, 2) 15-minute call, 3) ₹14,999 pilot sprint, 4) retainer if it works. Fill the brief below and it lands on WhatsApp.';
+if (/book|call|meet|talk|contact/.test(s)) return 'Book it: send the brief below on WhatsApp, and it routes straight to Aryan sir on WhatsApp. He takes closing calls personally.';
+if (/seo|google|maps|rank/.test(s)) return 'Local SEO is our home turf — Google Business Profile, Maps, schema and AEO so AI search recommends you.';
+if (/reel|video|content|instagram/.test(s)) return 'Ayush designs, Amrit edits, I script hooks and calendars. Reels built for retention first, then conversion.';
+if (/website|web|site/.test(s)) return 'Motion-first websites like this one — fast, SEO-ready, with brief builders that route leads straight to WhatsApp.';
+if (/ad|meta|facebook/.test(s)) return 'Meta Ads planned by me, approved by humans before a rupee moves. Paused drafts first, spend only on your go.';
+if (/telegram|real|human|aryan|whatsapp/.test(s)) return 'This chat is my instant FAQ brain. For the real conversation, continue on WhatsApp — it goes straight to Aryan sir, who approves every external move.';
+if (/hi|hello|hey|namaste/.test(s)) return 'Namaste. I am Satoshi, fourth Wing Man. Tell me your business type — salon, hotel, clothing brand, cafe — and I will point you at the fastest win.';
+return 'Noted. Best next step: a free mini-audit. Tell me your business and city, or send the brief below on WhatsApp and the team replies with specifics.';
+}
+function initSatoshiChats(scope) {
+(scope || document).querySelectorAll('[data-sat-chat]').forEach(function(chat) {
+if (chat.dataset.bound) return; chat.dataset.bound = '1';
+const log = chat.querySelector('[data-sat-log]');
+function add(text, who) { const d = document.createElement('div'); d.className = 'sat-msg ' + who; d.textContent = text; log.appendChild(d); log.scrollTop = log.scrollHeight; return d; }
+add('Namaste, I am Satoshi — fourth Wing Man and mascot. Ask me about services, pilot pricing or booking a call.', 'bot');
+function ask(q) { if (!q.trim()) return; add(q, 'user'); const t = add('Satoshi is typing…', 'bot typing'); setTimeout(function(){ t.remove(); add(satReply(q), 'bot'); }, 650); }
+chat.querySelector('[data-sat-form]').addEventListener('submit', function(e){ e.preventDefault(); const i = chat.querySelector('[data-sat-input]'); ask(i.value); i.value = ''; });
+chat.querySelectorAll('[data-sat-q]').forEach(function(b){ b.addEventListener('click', function(){ ask(b.getAttribute('data-sat-q')); }); });
+const lead = chat.querySelector('[data-sat-lead]');
+function syncLead() { const n = lead.querySelector('[data-lead-name]').value || '—'; const b = lead.querySelector('[data-lead-biz]').value || '—'; const need = lead.querySelector('[data-lead-need]').value; lead.querySelector('[data-lead-wa]').href = 'https://wa.me/916202858781?text=' + encodeURIComponent('Hi 4 Wing Men, I am ' + n + ' (' + b + '). I need: ' + need + '. Please send a free mini-audit.'); }
+lead.addEventListener('input', syncLead); lead.addEventListener('change', syncLead); syncLead();
+});
 }
 function buildSatoshiHTML(media) {
 return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('satoshi') +
-'<section class="zd-hero">' +
-'<div class="m-wrap zd-hero-grid">' +
-'<div class="m-reveal">' +
-'<div class="zd-status-bar"><span class="zd-em-dot"></span><span style="color:#10B981;font-weight:600;">STRATEGY COMMAND // BOARDROOM LIVE</span><span class="sd-tc-shimmer">ANALYTICS · FUNNELS · CLIENT MEETINGS</span></div>' +
-'<h1 class="zd-h1"><span class="zd-shiny">Satoshi</span></h1>' +
-'<div class="zd-kpi-strip">' +
-'<div class="zd-mini-kpi"><span>Brief Turnaround</span><strong class="m-tabular" data-countup="24" data-suffix="h">24h</strong><span style="color:#10B981;">Operating SLA</span></div>' +
-'<div class="zd-mini-kpi"><span>Service Pillars</span><strong class="m-tabular" data-countup="3">3</strong><span style="color:#7D95FF;">Tech · Content · Creative</span></div>' +
-'<div class="zd-mini-kpi"><span>Active Verticals</span><strong class="m-tabular" data-countup="6" data-suffix="+">6+</strong><span style="color:#EED174;">Auto · Gym · F&amp;B · Retail</span></div>' +
-'<div class="zd-mini-kpi"><span>Reporting</span><strong class="m-tabular" data-countup="100" data-suffix="%">100%</strong><span style="color:#10B981;">Direct Founder Access</span></div>' +
-'</div>' +
-'<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;">' +
-'<button type="button" class="m-btn-gold" data-brief-for="satoshi">' + svgIcon('calendar') + ' Book a Growth Call ' + svgIcon('arrowUpRight') + '</button>' +
-'<a href="#/aryan" style="color:#EED174;font-family:\'JetBrains Mono\',monospace;font-size:0.76rem;text-decoration:none;">Next Wing Man: Aryan Singh →</a>' +
-'</div>' +
-'</div>' +
-'<div class="zd-portrait m-reveal">' +
-'<img src="' + media.portraits.satoshi + '" alt="Satoshi — Fourth Member, Mascot and AI Operator, 4 Wing Men" />' +
-'<div class="zd-portrait-hud"><div style="display:flex;justify-content:space-between;"><span>EXEC // 4WM-02</span><span style="color:#10B981;">● OPEN</span></div><div style="display:flex;justify-content:space-between;"><span>SATOSHI</span><span>AI OPERATOR · MASCOT</span></div></div>' +
-'</div>' +
-'</div>' +
-'</section>' +
-'<section class="zsc-sec">' +
-'<div class="m-wrap">' +
-'<div class="zsc-shell" id="satoshiStrategyCmd">' +
-'<div class="zsc-top">' +
-'<div><span class="m-mono" style="font-size:0.68rem;color:#D4AF37;letter-spacing:0.12em;">00 // BOARDROOM STRATEGY COMMAND · LIVE SPRINT BLUEPRINT</span><h2 style="margin:5px 0 4px;font-size:clamp(1.5rem,2.8vw,2.15rem);">Simulate Your 90-Day Growth Architecture</h2><p style="margin:0;font-size:0.86rem;color:rgba(242,244,248,0.68);max-width:64ch;">Select your vertical and primary objective to preview Satoshi’s 30/60/90-day growth roadmap, pillar allocation, meeting cadence, and 4 Wing Men squad handoff.</p></div>' +
-'<span class="zd-badge">OPERATIONAL BLUEPRINT</span>' +
-'</div>' +
-'<div class="zsc-controls">' +
-'<div><span class="zsc-lbl">01 / Business Vertical</span><div class="zsc-pills">' +
-'<button type="button" class="zsc-pill is-active" data-zsc-v="retail">Retail &amp; Showroom</button>' +
-'<button type="button" class="zsc-pill" data-zsc-v="hospitality">Cafe &amp; Hospitality</button>' +
-'<button type="button" class="zsc-pill" data-zsc-v="fitness">Fitness &amp; Coaching</button>' +
-'<button type="button" class="zsc-pill" data-zsc-v="apparel">Apparel &amp; D2C</button>' +
-'</div></div>' +
-'<div><span class="zsc-lbl">02 / Primary 90-Day Goal</span><div class="zsc-pills">' +
-'<button type="button" class="zsc-pill zsc-pill--gold is-active" data-zsc-g="discovery">Local Discovery</button>' +
-'<button type="button" class="zsc-pill zsc-pill--gold" data-zsc-g="leads">Qualified Leads</button>' +
-'<button type="button" class="zsc-pill zsc-pill--gold" data-zsc-g="authority">Brand Authority</button>' +
-'</div></div>' +
-'</div>' +
-'<div class="zsc-bento">' +
-'<article class="zsc-card m-spot m-spot-border">' +
-'<div class="zsc-top"><span class="m-mono" style="font-size:0.66rem;color:rgba(242,244,248,0.58);">ROADMAP EXECUTION</span><span class="zd-badge" id="zscCadence">Bi-Weekly Boardroom Sync</span></div>' +
-'<div class="zsc-rail"><div class="zsc-track"><div class="zsc-fill" id="zscFill"></div></div>' +
-'<button type="button" class="zsc-step is-active" data-zsc-p="0"><span class="zsc-node">30D</span><span style="font-size:0.68rem;">Audit</span></button>' +
-'<button type="button" class="zsc-step" data-zsc-p="1"><span class="zsc-node">60D</span><span style="font-size:0.68rem;">Traction</span></button>' +
-'<button type="button" class="zsc-step" data-zsc-p="2"><span class="zsc-node">90D</span><span style="font-size:0.68rem;">Scale</span></button>' +
-'</div>' +
-'<div class="zsc-panel">' +
-'<div class="zsc-top"><h3 id="zscPTitle" style="margin:0;font-size:1.05rem;"></h3><span class="m-mono" id="zscPTag" style="font-size:0.64rem;color:#7D95FF;"></span></div>' +
-'<p id="zscPDesc" style="margin:0;font-size:0.84rem;line-height:1.55;color:rgba(242,244,248,0.78);"></p>' +
-'<div class="zsc-tgrid"><div class="zsc-mbox"><span>ANALYTICS CHECKPOINT</span><strong id="zscPKpi"></strong></div><div class="zsc-mbox"><span>CLIENT MEETING CADENCE</span><strong id="zscPMeet"></strong></div></div>' +
-'</div>' +
-'</article>' +
-'<article class="zsc-card m-spot m-spot-border">' +
-'<div class="zsc-top"><span class="m-mono" style="font-size:0.66rem;color:rgba(242,244,248,0.58);">WING MEN SQUAD HANDOFF</span><span class="zd-badge">ALLOCATION · 100%</span></div>' +
-'<div class="zsc-stage">' +
-'<div class="zsc-hub"><span class="m-mono" style="font-size:0.58rem;color:#D4AF37;">AI OPERATOR · MASCOT</span><strong style="display:block;font-size:0.95rem;margin:3px 0;">Satoshi</strong><span style="font-size:0.66rem;color:rgba(242,244,248,0.62);">3 Execution Pods</span></div>' +
-'<svg class="zsc-conn" viewBox="0 0 100 204" preserveAspectRatio="none" aria-hidden="true">' +
-'<defs><linearGradient id="zscGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#D4AF37"/><stop offset="100%" stop-color="#1B3BF5"/></linearGradient></defs>' +
-'<path class="zsc-pbase" d="M 0 102 C 44 102, 44 30, 100 30"/><path class="zsc-pbase" d="M 0 102 L 100 102"/><path class="zsc-pbase" d="M 0 102 C 44 102, 44 174, 100 174"/>' +
-'<path class="zsc-ppulse" d="M 0 102 C 44 102, 44 30, 100 30"/><path class="zsc-ppulse zsc-pp2" d="M 0 102 L 100 102"/><path class="zsc-ppulse zsc-pp3" d="M 0 102 C 44 102, 44 174, 100 174"/>' +
-'</svg>' +
-'<div class="zsc-pods">' +
-'<div class="zsc-pod"><div class="zsc-prow"><span>Tech &amp; Web (Aryan)</span><span class="m-mono" id="zscPctT" style="color:#D4AF37;">35%</span></div><div class="zsc-btrack"><div class="zsc-bfill" id="zscBarT" style="background:linear-gradient(90deg,#1B3BF5,#5B7BFF);"></div></div><p id="zscBrfT" style="margin:0;font-size:0.72rem;color:rgba(242,244,248,0.66);"></p></div>' +
-'<div class="zsc-pod"><div class="zsc-prow"><span>Reels &amp; Ads (Amrit)</span><span class="m-mono" id="zscPctC" style="color:#D4AF37;">40%</span></div><div class="zsc-btrack"><div class="zsc-bfill" id="zscBarC" style="background:linear-gradient(90deg,#B88E1E,#E7C864);"></div></div><p id="zscBrfC" style="margin:0;font-size:0.72rem;color:rgba(242,244,248,0.66);"></p></div>' +
-'<div class="zsc-pod"><div class="zsc-prow"><span>Creative &amp; Design (Ayush)</span><span class="m-mono" id="zscPctD" style="color:#D4AF37;">25%</span></div><div class="zsc-btrack"><div class="zsc-bfill" id="zscBarD" style="background:linear-gradient(90deg,#3B82F6,#93C5FD);"></div></div><p id="zscBrfD" style="margin:0;font-size:0.72rem;color:rgba(242,244,248,0.66);"></p></div>' +
-'</div>' +
-'</div>' +
-'<div class="zsc-agenda"><span class="m-mono" style="font-size:0.6rem;color:#D4AF37;font-weight:700;">CALL AGENDA PREVIEW //</span><span id="zscAgenda"></span></div>' +
-'</article>' +
-'</div>' +
-'</div>' +
-'</div>' +
-'</section>' +
-'<section class="zd-sec">' +
-'<div class="m-wrap">' +
-'<div class="zd-charts-grid">' +
-'<article class="zd-chart-card m-spot m-spot-border">' +
-'<div class="zd-chart-head">' +
-'<div><span class="m-mono" style="font-size:0.66rem;color:#EED174;">INFOGRAPHIC 01 // CONVERSION FUNNEL MODEL</span><h2 style="margin:3px 0 0;font-size:1.25rem;">4-Stage Drop-Off &amp; Conversion Architecture</h2></div>' +
-'<span class="zd-badge">BENCHMARK MODEL</span>' +
-'</div>' +
-'<div class="zd-tabs" style="margin-bottom:12px;">' +
-'<button type="button" class="zd-tab is-active" data-zd-funnel="0">Local Footfall</button>' +
-'<button type="button" class="zd-tab" data-zd-funnel="1">High-Ticket Lead Gen</button>' +
-'<button type="button" class="zd-tab" data-zd-funnel="2">Brand Authority</button>' +
-'</div>' +
-'<svg class="zd-funnel-svg" id="zdFunnelSvg" viewBox="0 0 600 250" role="img" aria-label="4-Stage Conversion Funnel Infographic"></svg>' +
-'<div class="zd-lever-bar" id="zdFunnelLever">LEVER // Click or hover any funnel stage to inspect Satoshi\'s primary conversion fix.</div>' +
-'</article>' +
-'<article class="zd-chart-card m-spot m-spot-border">' +
-'<div class="zd-chart-head">' +
-'<div><span class="m-mono" style="font-size:0.66rem;color:#7D95FF;">INFOGRAPHIC 02 // CHANNEL ALLOCATION</span><h2 style="margin:3px 0 0;font-size:1.25rem;">3-Pillar Strategy Mix Donut</h2></div>' +
-'<span class="zd-badge">SCOPE TELEMETRY</span>' +
-'</div>' +
-'<div class="zd-tabs" style="margin-bottom:14px;">' +
-'<button type="button" class="zd-tab is-active" data-zd-donut="0">Auto (Automotive)</button>' +
-'<button type="button" class="zd-tab" data-zd-donut="1">Gym &amp; Academy</button>' +
-'<button type="button" class="zd-tab" data-zd-donut="2">Local F&amp;B</button>' +
-'</div>' +
-'<div class="zd-donut-wrap">' +
-'<svg class="zd-donut-svg" id="zdDonutSvg" viewBox="0 0 220 220" role="img" aria-label="3-Pillar Channel Mix Donut Chart"></svg>' +
-'<div class="zd-legend" id="zdDonutLegend"></div>' +
-'</div>' +
-'</article>' +
-'</div>' +
-'<div class="zd-charts-grid-2">' +
-'<article class="zd-chart-card m-spot m-spot-border">' +
-'<div class="zd-chart-head">' +
-'<div><span class="m-mono" style="font-size:0.66rem;color:#EED174;">INFOGRAPHIC 03 // MOMENTUM CURVE</span><h2 style="margin:3px 0 0;font-size:1.25rem;">Strategy Engine vs. Ad-Hoc Posting</h2></div>' +
-'<div class="zd-tabs">' +
-'<button type="button" class="zd-tab" data-zd-vel="7d">7D</button>' +
-'<button type="button" class="zd-tab is-active" data-zd-vel="30d">30D</button>' +
-'<button type="button" class="zd-tab" data-zd-vel="90d">90D</button>' +
-'</div>' +
-'</div>' +
-'<svg id="zdAreaSvg" viewBox="0 0 600 225" style="width:100%;height:auto;display:block;" role="img" aria-label="Growth Velocity Area Chart"></svg>' +
-'<div class="zd-lever-bar" id="zdAreaNote" style="color:#C9D5FF;border-color:rgba(91,123,255,0.35);">30D RETAINER CYCLE // 12 Reels + 2 Structured Ads + Maps Review Loop compounds indexed momentum (15 → 68) vs. unstructured baseline (15 → 26).</div>' +
-'</article>' +
-'<article class="zd-chart-card m-spot m-spot-border">' +
-'<div class="zd-chart-head">' +
-'<div><span class="m-mono" style="font-size:0.66rem;color:#7D95FF;">INFOGRAPHIC 04 // DEPLOYED SCOPE DEPTH</span><h2 style="margin:3px 0 0;font-size:1.25rem;">Client Strategy Impact Matrix</h2></div>' +
-'<span class="zd-badge">REAL BETTIAH CLIENTS</span>' +
-'</div>' +
-'<div class="zd-matrix-rows" id="zdImpactRows"></div>' +
-'<div class="zd-lever-bar" id="zdImpactProof" style="margin-top:12px;">AUTOMOTIVE // 6-pg strategy deck, F1 NFC cards, 11-service site, 12 Reels + 2 Ads, direct WhatsApp Quote funnel.</div>' +
-'</article>' +
-'</div>' +
-'</div>' +
-'</section>' +
-'<section class="zd-sec">' +
-'<div class="m-wrap">' +
-'<span class="m-mono" style="font-size:0.72rem;color:#EED174;letter-spacing:0.08em;">05 // VISUAL 30-MINUTE DISCOVERY CALL TIMELINE</span>' +
-'<h2 style="margin:6px 0 6px;font-size:clamp(1.6rem,3vw,2.2rem);">Tap Any Timeblock to Preview Our Meeting Flow</h2>' +
-'<div class="zd-call-bar">' +
-'<button type="button" class="zd-call-seg is-active" data-zd-call="0"><span>00 — 05 MIN</span><strong>Diagnostic Snapshot</strong></button>' +
-'<button type="button" class="zd-call-seg" data-zd-call="1"><span>05 — 15 MIN</span><strong>Funnel &amp; Leak Teardown</strong></button>' +
-'<button type="button" class="zd-call-seg" data-zd-call="2"><span>15 — 25 MIN</span><strong>30/90-Day Growth Levers</strong></button>' +
-'<button type="button" class="zd-call-seg" data-zd-call="3"><span>25 — 30 MIN</span><strong>Scope &amp; Maker Fit</strong></button>' +
-'</div>' +
-'<div class="zd-chart-card" style="padding:16px 18px;">' +
-'<strong id="zdCallTitle" style="font-size:1rem;color:#fff;display:block;margin-bottom:4px;">00–05m // Business &amp; Local Market Snapshot</strong>' +
-'<div class="zd-call-chips" id="zdCallChips"><span class="zd-call-chip">Current Revenue Bottleneck</span><span class="zd-call-chip">Category Competitor Check</span><span class="zd-call-chip">Target Customer Profile</span></div>' +
-'</div>' +
-'<div class="m-dock"><span class="m-dock-item">' + svgIcon('chart') + ' Google Analytics</span><span class="m-dock-item">' + svgIcon('globe') + ' Meta Business Suite</span><span class="m-dock-item">' + svgIcon('calendar') + ' Google Calendar</span><span class="m-dock-item">' + svgIcon('chart') + ' Google Sheets</span><span class="m-dock-item">' + svgIcon('layers') + ' Notion</span><span class="m-dock-item">' + svgIcon('globe') + ' WhatsApp &amp; LinkedIn</span></div>' +
-'</div>' +
-'</section>';
+'<section class="sat-hero"><div class="m-wrap sat-hero-grid">' +
+'<div class="m-reveal"><span class="satoshi-kicker">FOURTH MEMBER · OFFICIAL MASCOT · AI OPERATOR</span>' +
+'<h1 class="sat-h1">SATOSHI<span>THE WING MAN WHO NEVER SLEEPS</span></h1>' +
+'<p class="sat-lede">Jarvis/Friday energy for 4 Wing Men. I research prospects, audit brands, plan content, build web and SEO systems, draft outreach and run Telegram ops — across all seven departments, 24/7.</p>' +
+'<div class="sat-stats"><div><strong>24/7</strong><span>Always on</span></div><div><strong>7</strong><span>Departments</span></div><div><strong>12</strong><span>Commands</span></div><div><strong>1</strong><span>Goal: customers</span></div></div>' +
+'<div style="display:flex;flex-wrap:wrap;gap:14px"><a class="m-btn-gold" href="https://wa.me/916202858781?text=Hi%20Satoshi%2C%20I%20want%20a%20free%20mini-audit" target="_blank" rel="noopener">Chat with Satoshi on WhatsApp ↗</a><button type="button" class="m-btn-shimmer" data-brief-for="satoshi">Book a Growth Call</button></div></div>' +
+'<div class="sat-stage m-reveal"><div class="satoshi-wing satoshi-wing-l"></div><div class="satoshi-mascot sat-mascot-lg"><img src="' + media.portraits.satoshi + '" alt="Satoshi — fourth member, mascot and AI operator, 4 Wing Men"></div><div class="satoshi-wing satoshi-wing-r"></div><div class="satoshi-orbit"><span>24/7</span><span>AI</span><span>4WM</span><span>SEO</span><span>ADS</span></div></div>' +
+'</div></section>' +
+'<section class="sat-sec"><div class="m-wrap"><span class="satoshi-kicker">CAPABILITY SYSTEM</span><h2 class="sat-h2">One mascot. Every department.</h2><div class="sat-bento">' +
+[['Prospecting','Researches and scores clothing brands and Bihar businesses before a single message is sent.'],['Mini-Audits','Three-point, evidence-based audits that turn cold outreach into a useful first touch.'],['Content Systems','Hooks, scripts, calendars and briefs for Ayush and Amrit to shoot and edit.'],['Web & SEO/AEO','Motion websites, local SEO, Google Maps and AI-search visibility for Bihar brands.'],['Ads Planning','Meta Ads structures and paused campaign drafts — humans approve every rupee.'],['Automation','Telegram command ops, lead routing and follow-up systems that never forget.']].map(function(c,i){return '<article class="sat-card m-reveal"><span>0'+(i+1)+'</span><h3>'+c[0]+'</h3><p>'+c[1]+'</p></article>';}).join('') +
+'</div></div></section>' +
+'<section class="sat-sec"><div class="m-wrap sat-two"><div><span class="satoshi-kicker">TELEGRAM COMMAND DECK</span><h2 class="sat-h2">The team runs on commands.</h2><p class="sat-lede">Inside 4 Wing Men X, one command pulls the goal, pipeline, leads, tasks or money view. Tap one:</p><div class="sat-cmds sat-cmds-lg">' +
+['/goal','/today','/pipeline','/leads','/outreach','/content','/tasks','/assign','/done','/report','/money','/help'].map(function(c){return '<button type="button" data-sat-cmd="'+c+'">'+c+'</button>';}).join('') +
+'</div><pre class="sat-term" data-sat-term>&gt; satoshi online. select a command_</pre></div>' +
+'<div><span class="satoshi-kicker">WORK SHOWCASE</span><h2 class="sat-h2">What I actually do daily.</h2><div class="sat-work">' +
+[['Pipeline engine','Qualified prospect batches with scores, evidence and send order.'],['Audit-first outreach','Personalized drafts with a free mini-audit — approved by Aryan sir before sending.'],['Credibility content','Design-led proof and offers for @4wingmen, three times a week.'],['Site & search','This website, Bihar SEO pages and brief-builder lead routing.']].map(function(c){return '<article><h3>'+c[0]+'</h3><p>'+c[1]+'</p></article>';}).join('') +
+'</div></div></div></section>' +
+'<section class="sat-sec"><div class="m-wrap"><span class="satoshi-kicker">TALK TO SATOSHI</span><h2 class="sat-h2">Ask. Qualify. Start.</h2>' +
+satChatHTML(media.portraits.satoshi, 'suite') +
+'</div></section>';
 }
 const MemberFXManager = {
 activeCleanup: null,
@@ -1833,7 +1737,7 @@ root.querySelector('#arBtnKick')?.addEventListener('click', () => { if (ttName) 
 const jsonBar = root.querySelector('#arJsonBar');
 const topoSpecs = [
 ['Entity Architecture + Brief', 'Brand Audit → Tech Spec', '24h Spec Turnaround', 'Conversion-Ready Scope'],
-['Next.js · React · Three.js · Canvas', 'Zero-Bloat Semantic DOM', 'Sub-1s First Paint', 'High-Converting Web App'],
+['Motion Web · Three.js · Canvas', 'Zero-Bloat Semantic DOM', 'Sub-1s First Paint', 'High-Converting Web App'],
 ['JSON-LD · GBP · GEO/AEO', 'Local Maps + AI Entity Graph', 'Top-3 Local Visibility', 'Organic Inbound Calls'],
 ['NFC Tap Cards · 3D Flipbooks', 'Zero-App Mobile Browser', 'Instant Tap-to-Action', 'Reviews & Digital Menus'],
 ['WhatsApp API · Brief Builder', 'Pre-Filled Lead Routing', 'Direct Founder Handoff', 'Qualified Client Inquiries']
@@ -1852,7 +1756,7 @@ node.addEventListener('click', (e) => { selectTopoNode(Number(node.getAttribute(
 const termOut = root.querySelector('#arTermBody'), termForm = root.querySelector('#arTermForm'), termInput = root.querySelector('#arTermInput');
 const cmdOutputs = {
 whoami: '> aryan_singh // Tech Officer @ 4 Wing Men (Bettiah, Bihar)\n> role: Custom websites, SEO/GEO/AEO, NFC cards, 3D Flipbooks & AR systems\n> status: SHIPPING · 0 extra WebGL contexts',
-stack: '> frontend: Next.js, React, TypeScript, Tailwind, Three.js, Canvas 2D\n> infra: Cloudflare, Vercel, Supabase · single-file zero-bundler capability',
+stack: '> craft: motion web, Three.js, Canvas 2D, semantic DOM\n> systems: SEO/GEO/AEO, NFC, WhatsApp lead routing',
 seo: '> seo_protocol: Google Business Profile + Local Schema + GEO/AEO entity signals\n> goal: Rank in Google Maps & AI search answers (ChatGPT / Perplexity)',
 nfc: '> hardware: F1-style NFC tap cards & review standees\n> interactive: Browser-native 3D menus & QR portals',
 help: '> commands: whoami | stack | seo | nfc | inspect web | inspect seo | inspect nfc | clear'
@@ -2215,250 +2119,11 @@ disposers.push(() => cancelAnimationFrame(gzRaf));
 }
 }
 if (slug === 'satoshi') {
-const ZSC_DATA = {
-retail: {
-cadence: 'Weekly Storefront Audit + Bi-Weekly Sync',
-agenda: 'Local search gap audit, high-margin SKU spotlight plan & showroom footfall tracking.',
-weights: { discovery: [35, 40, 25], leads: [40, 35, 25], authority: [25, 35, 40] },
-handoff: ['GBP optimization, local SEO/AEO pages & NFC review touchpoints.', 'Geo-targeted showroom Reels, seasonal offers & Meta local reach ads.', 'Interactive digital catalog flipbook & retail poster identity.'],
-phases: [
-{ t: 'Day 1–30: Local Footprint & Competitor Audit', tag: 'DIAGNOSTIC', d: 'Satoshi maps local search gaps, benchmarks nearby showrooms, and fixes Google Business Profile & inquiry routing leaks before ad spend begins.', kpi: 'GBP discovery actions & baseline inquiries', meet: '60m Kickoff + Week 2 Sync' },
-{ t: 'Day 31–60: High-Intent Reels & Catalog Activation', tag: 'TRACTION', d: 'Launch structured Reel hooks paired with a mobile flipbook catalog so shoppers browse collections before stepping into the store.', kpi: 'Catalog dwell, DM/WhatsApp inquiries & retention', meet: 'Bi-Weekly 30m KPI Review' },
-{ t: 'Day 61–90: Repeat Footfall & Review Flywheel', tag: 'SCALE', d: 'Double down on winning offer angles, automate post-visit NFC review capture, and lock the next-quarter seasonal campaign calendar.', kpi: 'Review velocity & cost-per-conversation', meet: 'Monthly Strategy Reset' }
-]
-},
-hospitality: {
-cadence: 'Bi-Weekly Menu & Footfall Review',
-agenda: 'Peak-hour occupancy levers, interactive menu conversion & neighborhood Reel reach.',
-weights: { discovery: [30, 45, 25], leads: [35, 40, 25], authority: [20, 40, 40] },
-handoff: ['Interactive 3D/digital menu, map-pack SEO & table-booking flow.', 'Crave-worthy Reels cadence, local creators & weekend geo-ads.', 'Editorial menu flipbook, table-tent printables & campaign posters.'],
-phases: [
-{ t: 'Day 1–30: Menu Positioning & Discovery Setup', tag: 'DIAGNOSTIC', d: 'Audit signature dishes, peak vs. off-peak hours, and Google Maps visibility to craft a focused hero-item content angle.', kpi: 'Maps direction clicks & menu link taps', meet: '60m Kickoff + Menu Sign-Off' },
-{ t: 'Day 31–60: Neighborhood Buzz & Geo Reels', tag: 'TRACTION', d: 'Deploy 8–12 high-retention Reels around hero dishes and ambience, backed by hyper-local radius targeting during lunch/dinner windows.', kpi: 'Local reach density & reservation DMs', meet: 'Bi-Weekly 25m Huddle' },
-{ t: 'Day 61–90: Loyalty Loops & Event Drops', tag: 'SCALE', d: 'Convert first-time diners into repeat regulars with WhatsApp VIP drops, seasonal menu launches, and consistent UGC reposting.', kpi: 'Repeat list growth & off-peak lift', meet: 'Monthly Retrospective' }
-]
-},
-fitness: {
-cadence: 'Bi-Weekly Trial Funnel Review',
-agenda: 'Trial-to-member drop-off diagnosis, transformation storytelling & WhatsApp lead follow-up.',
-weights: { discovery: [30, 45, 25], leads: [40, 40, 20], authority: [25, 35, 40] },
-handoff: ['High-converting trial page, local SEO & QR member feedback portal.', 'Trainer authority Reels, GTA-style launches & Meta lead ads.', 'Brand playbook PDF, gym floor posters & transformation templates.'],
-phases: [
-{ t: 'Day 1–30: Trial Funnel & Positioning Reset', tag: 'DIAGNOSTIC', d: 'Clarify membership tiers, remove friction from trial sign-ups, and define clear persona hooks for beginners vs. serious lifters.', kpi: 'Landing click-to-inquiry & response SLA', meet: '60m Kickoff + Offer Call' },
-{ t: 'Day 31–60: Lead Engine & Authority Reels', tag: 'TRACTION', d: 'Pair daily coaching/vibe Reels with structured trial ads and a tight WhatsApp follow-up script to book floor walkthroughs.', kpi: 'Qualified trial bookings & show-up rate', meet: 'Bi-Weekly Funnel Call' },
-{ t: 'Day 61–90: Referral & Retention Engine', tag: 'SCALE', d: 'Introduce community challenges, member referral incentives, and quarterly renewal campaigns backed by clean cohort tracking.', kpi: 'Trial-to-member conversion signals', meet: 'Monthly Growth Review' }
-]
-},
-apparel: {
-cadence: 'Weekly Drop & Creative Review',
-agenda: 'Lookbook conversion flow, drop-calendar sequencing & audience segmentation.',
-weights: { discovery: [30, 40, 30], leads: [45, 35, 20], authority: [25, 30, 45] },
-handoff: ['Fast D2C landing page, analytics events & AEO product pages.', 'Styling Reels, founder POV storytelling & retargeting ad sequences.', 'Interactive 3D lookbook flipbook, graphic packs & key visuals.'],
-phases: [
-{ t: 'Day 1–30: Brand Positioning & Storefront Audit', tag: 'DIAGNOSTIC', d: 'Map collection hierarchy, audit mobile product-page friction, and lock a cohesive visual language before scaling traffic.', kpi: 'Product page dwell & DM purchase intent', meet: '60m Kickoff + Brief Lock' },
-{ t: 'Day 31–60: Drop Campaign & Lookbook Launch', tag: 'TRACTION', d: 'Release an interactive digital lookbook alongside multi-angle styling Reels and segmented retargeting creatives.', kpi: 'Lookbook engagement & creative CTR', meet: 'Bi-Weekly Creative Sync' },
-{ t: 'Day 61–90: Repeat Buyers & Evergreen Scaling', tag: 'SCALE', d: 'Build post-purchase retention loops, refine winning creative hooks, and plan the next capsule drop with live demand data.', kpi: 'Repeat buyer share & hook stability', meet: 'Monthly Drop Debrief' }
-]
-}
-};
-const zscState = { v: 'retail', g: 'discovery', p: 0 };
-function renderZsc() {
-const bp = ZSC_DATA[zscState.v] || ZSC_DATA.retail;
-const ph = bp.phases[zscState.p] || bp.phases[0];
-const [wT, wC, wD] = bp.weights[zscState.g] || bp.weights.discovery;
-const fill = root.querySelector('#zscFill'); if (fill) fill.style.width = (zscState.p * 50) + '%';
-root.querySelectorAll('[data-zsc-p]').forEach((b, i) => { b.classList.toggle('is-active', i === zscState.p); b.classList.toggle('is-passed', i < zscState.p); });
-const setTxt = (id, v) => { const el = root.querySelector('#' + id); if (el) el.textContent = v; };
-setTxt('zscCadence', bp.cadence); setTxt('zscPTitle', ph.t); setTxt('zscPTag', ph.tag);
-setTxt('zscPDesc', ph.d); setTxt('zscPKpi', ph.kpi); setTxt('zscPMeet', ph.meet);
-setTxt('zscPctT', wT + '%'); setTxt('zscPctC', wC + '%'); setTxt('zscPctD', wD + '%');
-setTxt('zscBrfT', bp.handoff[0]); setTxt('zscBrfC', bp.handoff[1]); setTxt('zscBrfD', bp.handoff[2]);
-setTxt('zscAgenda', bp.agenda);
-const bT = root.querySelector('#zscBarT'), bC = root.querySelector('#zscBarC'), bD = root.querySelector('#zscBarD');
-if (bT) bT.style.width = wT + '%'; if (bC) bC.style.width = wC + '%'; if (bD) bD.style.width = wD + '%';
-}
-renderZsc();
-root.querySelectorAll('[data-zsc-v]').forEach(b => b.addEventListener('click', (e) => {
-zscState.v = b.getAttribute('data-zsc-v');
-root.querySelectorAll('[data-zsc-v]').forEach(x => x.classList.toggle('is-active', x === b));
-renderZsc(); fireSparks(e.clientX, e.clientY, '#1B3BF5');
-}, { signal: sig }));
-root.querySelectorAll('[data-zsc-g]').forEach(b => b.addEventListener('click', (e) => {
-zscState.g = b.getAttribute('data-zsc-g');
-root.querySelectorAll('[data-zsc-g]').forEach(x => x.classList.toggle('is-active', x === b));
-renderZsc(); fireSparks(e.clientX, e.clientY, '#D4AF37');
-}, { signal: sig }));
-root.querySelectorAll('[data-zsc-p]').forEach(b => b.addEventListener('click', () => {
-zscState.p = Number(b.getAttribute('data-zsc-p'));
-renderZsc();
-}, { signal: sig }));
-const funnelData = [
-[
-{ lbl: '01 Local Reach', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // Geo-targeted 3s hook Reels + local creator collabs for F&B & Brindavanwala.' },
-{ lbl: '02 Reel / Menu View', pct: 38, w: 280, col: '#3B5BFF', fix: 'FIX // Interactive 3D digital menu + crisp dish storytelling holds attention.' },
-{ lbl: '03 Maps / Directions', pct: 14, w: 190, col: '#8C84D9', fix: 'FIX // Google Business Profile optimization + NFC tabletop review loops.' },
-{ lbl: '04 In-Store Visit', pct: 6, w: 130, col: '#D4AF37', fix: 'FIX // Clear weekend offer hooks turning digital discovery into table footfall.' }
-],
-[
-{ lbl: '01 Targeted Reach', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // High-gloss PPF & ceramic Reels filtered for local car owners.' },
-{ lbl: '02 Service Page Visit', pct: 24, w: 250, col: '#3B5BFF', fix: 'FIX // 11-service tiered landing page clarifies pricing & builds studio authority.' },
-{ lbl: '03 WhatsApp Quote', pct: 9, w: 170, col: '#8C84D9', fix: 'FIX // 1-tap structured WhatsApp brief eliminates inquiry friction.' },
-{ lbl: '04 Bay Booking', pct: 3.5, w: 120, col: '#D4AF37', fix: 'FIX // Same-day founder callback & transparent PPF inspection checklist.' }
-],
-[
-{ lbl: '01 Local Discovery', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // Viral GTA VI-styled launch film + 12-Reel monthly engine (fitness / beauty).' },
-{ lbl: '02 Playbook Read', pct: 31, w: 270, col: '#3B5BFF', fix: 'FIX // 8-page interactive brand playbook builds instant category differentiation.' },
-{ lbl: '03 Inquiry / Walk-In', pct: 12, w: 185, col: '#8C84D9', fix: 'FIX // Structured Meta lead-gen ads + direct WhatsApp trial pass.' },
-{ lbl: '04 Enrollment', pct: 5, w: 128, col: '#D4AF37', fix: 'FIX // Live QR member feedback loop strengthens retention & referrals.' }
-]
-];
-const funnelSvg = root.querySelector('#zdFunnelSvg'), funnelLever = root.querySelector('#zdFunnelLever');
-function renderFunnel(idx) {
-if (!funnelSvg) return;
-const stages = funnelData[idx] || funnelData[0];
-const cx = 240, h = 48, gap = 10;
-let html = '';
-stages.forEach((st, i) => {
-const y = 12 + i * (h + gap);
-const wTop = st.w;
-const wBot = i < stages.length - 1 ? Math.max(stages[i + 1].w + 26, st.w * 0.78) : st.w * 0.84;
-const pts = `${cx - wTop/2},${y} ${cx + wTop/2},${y} ${cx + wBot/2},${y+h} ${cx - wBot/2},${y+h}`;
-html += `<g class="zd-funnel-stage" data-fstage="${i}">` +
-`<polygon points="${pts}" fill="${st.col}" fill-opacity="0.86" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>` +
-`<text x="${cx}" y="${y + 22}" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="600">${st.lbl}</text>` +
-`<text x="${cx}" y="${y + 39}" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="JetBrains Mono, monospace" font-size="11">${st.pct}% benchmark</text>` +
-`<line x1="${cx + wTop/2 + 8}" y1="${y + h/2}" x2="476" y2="${y + h/2}" stroke="rgba(255,255,255,0.18)" stroke-dasharray="3 3"/>` +
-`<text x="484" y="${y + h/2 + 4}" fill="#EED174" font-family="JetBrains Mono, monospace" font-size="10.5">${i === 0 ? 'ENTRY' : ('→ ' + st.pct + '%')}</text>` +
-`</g>`;
-});
-funnelSvg.innerHTML = html;
-if (funnelLever) funnelLever.textContent = stages[0].fix;
-funnelSvg.querySelectorAll('[data-fstage]').forEach(g => {
-const show = () => { const s = stages[Number(g.getAttribute('data-fstage'))]; if (s && funnelLever) funnelLever.textContent = s.fix; };
-g.addEventListener('pointerenter', show, { signal: sig });
-g.addEventListener('click', show, { signal: sig });
-});
-}
-renderFunnel(0);
-root.querySelectorAll('[data-zd-funnel]').forEach(btn => {
-btn.addEventListener('click', (e) => {
-root.querySelectorAll('[data-zd-funnel]').forEach(b => b.classList.toggle('is-active', b === btn));
-renderFunnel(Number(btn.getAttribute('data-zd-funnel')));
-fireSparks(e.clientX, e.clientY, '#D4AF37');
-}, { signal: sig });
-});
-const donutData = [
-[{ lbl: 'Content & Reels', pct: 45, col: '#D4AF37', sub: '12 Reels, PPF showcases & 2 Meta Ads' }, { lbl: 'Tech & Local SEO', pct: 35, col: '#1B3BF5', sub: '11-service site, GBP & NFC cards' }, { lbl: 'Creative & Print', pct: 20, col: '#94A3B8', sub: 'F1 cards, inauguration invites & kits' }],
-[{ lbl: 'Content & Reels', pct: 50, col: '#D4AF37', sub: 'GTA VI launch film + 12-Reel engine' }, { lbl: 'Tech & Ops', pct: 25, col: '#1B3BF5', sub: 'Live QR feedback portal & Maps SEO' }, { lbl: 'Creative & Playbooks', pct: 25, col: '#94A3B8', sub: '8-page interactive brand playbook' }],
-[{ lbl: 'Content & Reels', pct: 55, col: '#D4AF37', sub: '4-pillar dish Reels & food-creator hooks' }, { lbl: 'Creative & 3D Menus', pct: 30, col: '#94A3B8', sub: 'Interactive 3D flipbook & visual identity' }, { lbl: 'Tech & Local Maps', pct: 15, col: '#1B3BF5', sub: 'Google Business Profile & QR routing' }]
-];
-const donutSvg = root.querySelector('#zdDonutSvg'), donutLegend = root.querySelector('#zdDonutLegend');
-function renderDonut(idx) {
-if (!donutSvg || !donutLegend) return;
-const segs = donutData[idx] || donutData[0];
-const r = 74, c = 2 * Math.PI * r;
-let acc = 0, circles = '';
-segs.forEach((sg, i) => {
-const len = (sg.pct / 100) * c;
-circles += `<circle class="zd-donut-seg" data-dseg="${i}" cx="110" cy="110" r="${r}" fill="none" stroke="${sg.col}" stroke-width="24" stroke-dasharray="${len.toFixed(1)} ${c.toFixed(1)}" stroke-dashoffset="${(-acc).toFixed(1)}" transform="rotate(-90 110 110)"/>`;
-acc += len;
-});
-donutSvg.innerHTML = `<circle cx="110" cy="110" r="${r}" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="24"/>` + circles +
-`<text id="zdDonutPct" x="110" y="108" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-size="26" font-weight="700">${segs[0].pct}%</text>` +
-`<text id="zdDonutLbl" x="110" y="128" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">${segs[0].lbl.toUpperCase()}</text>`;
-donutLegend.innerHTML = segs.map((sg, i) =>
-`<div class="zd-leg-row" data-dseg="${i}"><div class="zd-leg-top"><span style="color:${sg.col};font-weight:600;">● ${sg.lbl}</span><strong class="m-tabular">${sg.pct}%</strong></div><div class="zd-leg-sub">${sg.sub}</div></div>`
-).join('');
-const pctTxt = donutSvg.querySelector('#zdDonutPct'), lblTxt = donutSvg.querySelector('#zdDonutLbl');
-root.querySelectorAll('[data-dseg]').forEach(el => {
-el.addEventListener('pointerenter', () => {
-const sg = segs[Number(el.getAttribute('data-dseg'))];
-if (sg && pctTxt && lblTxt) { pctTxt.textContent = sg.pct + '%'; lblTxt.textContent = sg.lbl.toUpperCase(); }
-}, { signal: sig });
-});
-}
-renderDonut(0);
-root.querySelectorAll('[data-zd-donut]').forEach(btn => {
-btn.addEventListener('click', () => {
-root.querySelectorAll('[data-zd-donut]').forEach(b => b.classList.toggle('is-active', b === btn));
-renderDonut(Number(btn.getAttribute('data-zd-donut')));
-}, { signal: sig });
-});
-const areaData = {
-'7d':  { labels: ['D1','D2','D3','D4','D5','D6','D7'], eng: [12,18,24,29,34,38,42], base: [12,13,14,15,16,17,18], note: '7D LAUNCH SPRINT // GBP setup + first 3 Reels + landing/menu launch (Momentum 12 → 42 vs. Ad-Hoc 12 → 18).' },
-'30d': { labels: ['D5','D10','D15','D20','D25','D30'], eng: [15,26,38,49,59,68], base: [15,17,20,22,24,26], note: '30D RETAINER CYCLE // 12 Reels + 2 Structured Ads + Maps Review Loop (Momentum 15 → 68 vs. Ad-Hoc 15 → 26).' },
-'90d': { labels: ['W2','W4','W6','W8','W10','W12'], eng: [18,34,50,66,81,94], base: [18,21,24,26,29,31], note: '90D COMPOUNDING QUARTER // SEO/GEO indexing + retargeting + repeat footfall (Momentum 18 → 94 vs. Ad-Hoc 18 → 31).' }
-};
-const areaSvg = root.querySelector('#zdAreaSvg'), areaNote = root.querySelector('#zdAreaNote');
-function renderArea(key) {
-if (!areaSvg) return;
-const d = areaData[key] || areaData['30d'];
-const padL = 36, padR = 20, padT = 18, padB = 28, W = 600 - padL - padR, H = 225 - padT - padB;
-const toXY = (arr) => arr.map((v, i) => [padL + (i / (arr.length - 1)) * W, padT + H - (v / 100) * H]);
-const pEng = toXY(d.eng), pBase = toXY(d.base);
-const linePath = (pts) => pts.map((p, i) => (i === 0 ? 'M' : 'L') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' ');
-const areaPath = linePath(pEng) + ` L${pEng[pEng.length-1][0].toFixed(1)} ${(padT+H).toFixed(1)} L${pEng[0][0].toFixed(1)} ${(padT+H).toFixed(1)} Z`;
-let grid = '';
-[0, 25, 50, 75, 100].forEach(v => {
-const y = padT + H - (v / 100) * H;
-grid += `<line x1="${padL}" y1="${y}" x2="${padL+W}" y2="${y}" stroke="rgba(255,255,255,0.08)"/><text x="${padL-8}" y="${y+3}" text-anchor="end" fill="rgba(255,255,255,0.45)" font-family="JetBrains Mono, monospace" font-size="9">${v}</text>`;
-});
-const xLbls = d.labels.map((l, i) => `<text x="${(padL + (i/(d.labels.length-1))*W).toFixed(1)}" y="${padT+H+18}" text-anchor="middle" fill="rgba(255,255,255,0.55)" font-family="JetBrains Mono, monospace" font-size="9.5">${l}</text>`).join('');
-const dots = pEng.map((p, i) => `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="4.2" fill="#D4AF37" stroke="#0C101B" stroke-width="1.5"/>`).join('');
-areaSvg.innerHTML = `<defs><linearGradient id="zdGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D4AF37" stop-opacity="0.34"/><stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/></linearGradient></defs>` +
-grid + xLbls +
-`<path d="${areaPath}" fill="url(#zdGrad)"/>` +
-`<path d="${linePath(pBase)}" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="5 5"/>` +
-`<path d="${linePath(pEng)}" fill="none" stroke="#D4AF37" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>` + dots;
-if (areaNote) areaNote.textContent = d.note;
-}
-renderArea('30d');
-root.querySelectorAll('[data-zd-vel]').forEach(btn => {
-btn.addEventListener('click', () => {
-root.querySelectorAll('[data-zd-vel]').forEach(b => b.classList.toggle('is-active', b === btn));
-renderArea(btn.getAttribute('data-zd-vel'));
-}, { signal: sig });
-});
-const matrixData = [
-{ name: 'Automotive Detailing', tag: 'AUTOMOTIVE', scores: [95, 90, 95, 90], proof: 'AUTOMOTIVE // 6-pg strategy deck, F1 NFC cards, 11-service site, 12 Reels + 2 Ads, direct WhatsApp Quote funnel.' },
-{ name: 'Fitness Club', tag: 'FITNESS', scores: [90, 95, 65, 90], proof: 'FITNESS // 8-pg interactive brand playbook, GTA VI launch commercial, live QR complaint & feedback portal.' },
-{ name: 'F&B Cafe', tag: 'F&B', scores: [80, 90, 20, 65], proof: 'F&B // 7-pg brand deck, 4-pillar 12-Reel strategy, AI dish commercials (Web/SEO intentionally deferred for Reels-first footfall).' },
-{ name: 'Brindavanwala Pure Veg', tag: 'HOSPITALITY', scores: [85, 55, 75, 85], proof: 'BRINDAVANWALA // Editorial menu transformed into a live hosted interactive 3D digital flipbook + Maps presence.' }
-];
-const impactRows = root.querySelector('#zdImpactRows'), impactProof = root.querySelector('#zdImpactProof');
-const dimLabels = ['Positioning', 'Content', 'Web/SEO', 'Conversion'];
-if (impactRows) {
-impactRows.innerHTML = matrixData.map((c, idx) =>
-`<div class="zd-mx-row${idx === 0 ? ' is-active' : ''}" data-mx-idx="${idx}">` +
-`<div class="zd-mx-head"><span>${c.name}</span><span class="m-mono" style="font-size:0.62rem;color:#7D95FF;">${c.tag}</span></div>` +
-`<div class="zd-mx-bars">` +
-c.scores.map((sc, si) => `<div class="zd-bar-col"><span><em>${dimLabels[si]}</em><b>${sc}%</b></span><div class="zd-bar-track"><div class="zd-bar-fill" style="width:${sc}%;"></div></div></div>`).join('') +
-`</div>` +
-`</div>`
-).join('');
-impactRows.querySelectorAll('[data-mx-idx]').forEach(row => {
-row.addEventListener('click', () => {
-const idx = Number(row.getAttribute('data-mx-idx'));
-impactRows.querySelectorAll('[data-mx-idx]').forEach(r => r.classList.toggle('is-active', r === row));
-if (impactProof) impactProof.textContent = matrixData[idx].proof;
-}, { signal: sig });
-});
-}
-const callSteps = [
-{ t: '00–05m // Business & Local Market Snapshot', chips: ['Current Revenue Bottleneck', 'Category Competitor Check', 'Target Customer Profile'] },
-{ t: '05–15m // Funnel & Content Leak Teardown', chips: ['Instagram Grid & Hook Audit', 'Google Maps & SEO Check', 'Website / WhatsApp Friction'] },
-{ t: '15–25m // 30/90-Day Growth Levers', chips: ['Priority Service Pillar Mix', '12-Reel + Meta Ads Blueprint', 'KPI & Review Cadence'] },
-{ t: '25–30m // Scope & Direct Maker Fit', chips: ['Written Brief within 24h', 'Aryan / Ayush / Amrit Allocation', 'Sprint Kickoff Date'] }
-];
-const callTitle = root.querySelector('#zdCallTitle'), callChips = root.querySelector('#zdCallChips');
-root.querySelectorAll('[data-zd-call]').forEach(seg => {
-seg.addEventListener('click', () => {
-const st = callSteps[Number(seg.getAttribute('data-zd-call'))] || callSteps[0];
-root.querySelectorAll('[data-zd-call]').forEach(s => s.classList.toggle('is-active', s === seg));
-if (callTitle) callTitle.textContent = st.t;
-if (callChips) callChips.innerHTML = st.chips.map(c => '<span class="zd-call-chip">' + c + '</span>').join('');
-}, { signal: sig });
-});
+initSatoshiChats(root);
+const term = root.querySelector('[data-sat-term]');
+const cmdOut = { '/goal': '> goal: $1,000/month agency revenue\n> math: 2 local retainers + 1 clothing brand', '/today': '> today: pipeline, replies, P0 tasks, money view', '/pipeline': '> research → qualified → audit → outreach → call → pilot → retainer', '/leads': '> qualified prospects with scores + evidence + send order', '/outreach': '> drafts ready; sending needs Aryan sir approval', '/content': '> @4wingmen content calendar, next post + owners', '/tasks': '> open tasks by owner, P0 first', '/assign': '> /assign <task> @name — owner + due date locked', '/done': '> mark done, /report updates instantly', '/report': '> weekly KPI + pipeline report', '/money': '> revenue, pilots, retainers vs $1,000 goal', '/help': '> 12 commands. Telegram = 4 Wing Men work only.' };
+root.querySelectorAll('[data-sat-cmd]').forEach(function(b){ b.addEventListener('click', function(){ root.querySelectorAll('[data-sat-cmd]').forEach(function(x){ x.classList.toggle('is-active', x === b); }); if (term) term.textContent = cmdOut[b.getAttribute('data-sat-cmd')] || '> unknown command'; }); });
+if (window.gsap && !REDUCED_MOTION()) { gsap.from(root.querySelectorAll('.sat-card,.sat-work article'), { y: 36, opacity: 0, stagger: 0.08, duration: 0.8, ease: 'power3.out', scrollTrigger: window.ScrollTrigger ? { trigger: root.querySelector('.sat-bento'), start: 'top 85%' } : undefined }); }
 }
 this.activeCleanup = () => { if (rafId) cancelAnimationFrame(rafId); disposers.forEach(fn => { try { fn(); } catch (e) {} }); };
 }
@@ -2515,5 +2180,6 @@ window.location.hash = '#/' + card.getAttribute('data-member-route');
 });
 });
 window.addEventListener('hashchange', applyRoute);
+initSatoshiChats(document);
 applyRoute();
 })();
