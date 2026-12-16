@@ -1551,6 +1551,47 @@ function syncLead() { const n = lead.querySelector('[data-lead-name]').value || 
 lead.addEventListener('input', syncLead); lead.addEventListener('change', syncLead); syncLead();
 });
 }
+
+function satDiveHTML(avatar) {
+return '<div class="sat-dive" data-sat-dive>' +
+'<div class="sat-dive-word" aria-hidden="true">SATOSHI</div>' +
+'<div class="sat-dive-tag" aria-hidden="true">the wing man who never sleeps →</div>' +
+'<img class="sat-dive-char" src="' + avatar + '" alt="Satoshi — fourth member, mascot and AI operator, 4 Wing Men" />' +
+'<div class="sat-badge" aria-label="Satoshi ID badge"><span class="sat-badge-hole"></span><strong>SATOSHI</strong><span>AI Agent · 4 Wing Men</span><code>4WM-04 · ONLINE 24/7</code></div>' +
+'<div class="sat-laptop"><div class="sat-screen">' +
+'<div class="sat-screen-bar"><i></i><i></i><i></i><span>satoshi@4wingmen — work queue</span></div>' +
+'<div class="sat-case"><span class="sat-case-kicker" data-case-kicker>CASE 01 / 06</span><h3 data-case-title>Prospect Research</h3><p data-case-desc>Scores clothing brands and Bihar businesses with evidence before a single message is sent.</p><div class="sat-case-meta"><span data-case-ticket>TICKET · LEADS-001</span><span data-case-status>STATUS · RUNNING</span></div></div>' +
+'<div class="sat-case-nav"><button type="button" data-case-prev aria-label="Previous case">← Prev</button><button type="button" class="sat-dive-btn" data-dive-btn>Dive in ↓</button><button type="button" data-case-next aria-label="Next case">Next →</button></div>' +
+'</div><div class="sat-laptop-base"></div></div></div>';
+}
+const SAT_CASES = [
+['Prospect Research','Scores clothing brands and Bihar businesses with evidence before a single message is sent.','LEADS-001','RUNNING'],
+['Mini-Audits','Three-point, evidence-based audits that turn cold outreach into a useful first touch.','AUDIT-002','RUNNING'],
+['Outreach Drafts','Personalized emails and follow-ups, drafted for Aryan sir to approve before sending.','OUTREACH-003','AWAITING APPROVAL'],
+['Web & SEO/AEO','Landing pages, technical SEO and answer-engine visibility for Bihar brands.','WEB-004','SHIPPING'],
+['Content & Ads Plans','Reels hooks, scripts, calendars and paused Meta ads plans for the team to execute.','CONTENT-005','IN QUEUE'],
+['Telegram Ops & Chat','Team commands, pipeline views and instant chat that routes leads to WhatsApp.','OPS-006','ONLINE 24/7']
+];
+function initSatDives(scope) {
+(scope || document).querySelectorAll('[data-sat-dive]').forEach(function(dive) {
+if (dive.dataset.ready) return; dive.dataset.ready = '1';
+let i = 0;
+function show(n) { i = (n + SAT_CASES.length) % SAT_CASES.length; const c = SAT_CASES[i];
+dive.querySelector('[data-case-kicker]').textContent = 'CASE 0' + (i + 1) + ' / 06';
+dive.querySelector('[data-case-title]').textContent = c[0];
+dive.querySelector('[data-case-desc]').textContent = c[1];
+dive.querySelector('[data-case-ticket]').textContent = 'TICKET · ' + c[2];
+dive.querySelector('[data-case-status]').textContent = 'STATUS · ' + c[3]; }
+dive.querySelector('[data-case-prev]').addEventListener('click', function(){ show(i - 1); });
+dive.querySelector('[data-case-next]').addEventListener('click', function(){ show(i + 1); });
+const btn = dive.querySelector('[data-dive-btn]');
+btn.addEventListener('click', function(){
+const on = dive.classList.toggle('is-dived');
+btn.textContent = on ? 'Surface ↑' : 'Dive in ↓';
+if (on) { const chat = dive.closest('section') && dive.closest('section').querySelector('[data-sat-chat]'); setTimeout(function(){ (chat || dive.querySelector('.sat-laptop')).scrollIntoView({behavior:'smooth', block:'center'}); }, 650); }
+});
+});
+}
 function buildSatoshiHTML(media) {
 return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('satoshi') +
 '<section class="sat-hero"><div class="m-wrap sat-hero-grid">' +
@@ -1559,7 +1600,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('satoshi') +
 '<p class="sat-lede">Jarvis/Friday energy for 4 Wing Men. I research prospects, audit brands, plan content, build web and SEO systems, draft outreach and run Telegram ops — across all seven departments, 24/7.</p>' +
 '<div class="sat-stats"><div><strong>24/7</strong><span>Always on</span></div><div><strong>7</strong><span>Departments</span></div><div><strong>12</strong><span>Commands</span></div><div><strong>1</strong><span>Goal: customers</span></div></div>' +
 '<div style="display:flex;flex-wrap:wrap;gap:14px"><a class="m-btn-gold" href="https://wa.me/916202858781?text=Hi%20Satoshi%2C%20I%20want%20a%20free%20mini-audit" target="_blank" rel="noopener">Chat with Satoshi on WhatsApp ↗</a><button type="button" class="m-btn-shimmer" data-brief-for="satoshi">Book a Growth Call</button></div></div>' +
-'<div class="sat-stage m-reveal"><div class="satoshi-wing satoshi-wing-l"></div><div class="satoshi-mascot sat-mascot-lg"><img src="' + media.portraits.satoshi + '" alt="Satoshi — fourth member, mascot and AI operator, 4 Wing Men"></div><div class="satoshi-wing satoshi-wing-r"></div><div class="satoshi-orbit"><span>24/7</span><span>AI</span><span>4WM</span><span>SEO</span><span>ADS</span></div></div>' +
+satDiveHTML(media.portraits.satoshi) +
 '</div></section>' +
 '<section class="sat-sec"><div class="m-wrap"><span class="satoshi-kicker">CAPABILITY SYSTEM</span><h2 class="sat-h2">One mascot. Every department.</h2><div class="sat-bento">' +
 [['Prospecting','Researches and scores clothing brands and Bihar businesses before a single message is sent.'],['Mini-Audits','Three-point, evidence-based audits that turn cold outreach into a useful first touch.'],['Content Systems','Hooks, scripts, calendars and briefs for Ayush and Amrit to shoot and edit.'],['Web & SEO/AEO','Motion websites, local SEO, Google Maps and AI-search visibility for Bihar brands.'],['Ads Planning','Meta Ads structures and paused campaign drafts — humans approve every rupee.'],['Automation','Telegram command ops, lead routing and follow-up systems that never forget.']].map(function(c,i){return '<article class="sat-card m-reveal"><span>0'+(i+1)+'</span><h3>'+c[0]+'</h3><p>'+c[1]+'</p></article>';}).join('') +
@@ -2119,11 +2160,10 @@ disposers.push(() => cancelAnimationFrame(gzRaf));
 }
 }
 if (slug === 'satoshi') {
-initSatoshiChats(root);
+initSatoshiChats(root); initSatDives(root);
 const term = root.querySelector('[data-sat-term]');
 const cmdOut = { '/goal': '> goal: $1,000/month agency revenue\n> math: 2 local retainers + 1 clothing brand', '/today': '> today: pipeline, replies, P0 tasks, money view', '/pipeline': '> research → qualified → audit → outreach → call → pilot → retainer', '/leads': '> qualified prospects with scores + evidence + send order', '/outreach': '> drafts ready; sending needs Aryan sir approval', '/content': '> @4wingmen content calendar, next post + owners', '/tasks': '> open tasks by owner, P0 first', '/assign': '> /assign <task> @name — owner + due date locked', '/done': '> mark done, /report updates instantly', '/report': '> weekly KPI + pipeline report', '/money': '> revenue, pilots, retainers vs $1,000 goal', '/help': '> 12 commands. Telegram = 4 Wing Men work only.' };
 root.querySelectorAll('[data-sat-cmd]').forEach(function(b){ b.addEventListener('click', function(){ root.querySelectorAll('[data-sat-cmd]').forEach(function(x){ x.classList.toggle('is-active', x === b); }); if (term) term.textContent = cmdOut[b.getAttribute('data-sat-cmd')] || '> unknown command'; }); });
-if (window.gsap && !REDUCED_MOTION()) { gsap.from(root.querySelectorAll('.sat-card,.sat-work article'), { y: 36, opacity: 0, stagger: 0.08, duration: 0.8, ease: 'power3.out', scrollTrigger: window.ScrollTrigger ? { trigger: root.querySelector('.sat-bento'), start: 'top 85%' } : undefined }); }
 }
 this.activeCleanup = () => { if (rafId) cancelAnimationFrame(rafId); disposers.forEach(fn => { try { fn(); } catch (e) {} }); };
 }
@@ -2180,6 +2220,6 @@ window.location.hash = '#/' + card.getAttribute('data-member-route');
 });
 });
 window.addEventListener('hashchange', applyRoute);
-initSatoshiChats(document);
+initSatoshiChats(document); initSatDives(document);
 applyRoute();
 })();
