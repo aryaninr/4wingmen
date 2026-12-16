@@ -33,104 +33,9 @@
       if (window.EyeLoader) window.EyeLoader.replay();
     });
 
-    // ================= 2. AUTO-ROTATING CLIENT REELS + LOOP + MUTE TOGGLE =================
-    const reelsRail = document.getElementById('reelsRail');
-    const reelPrev = document.getElementById('reelPrev');
-    const reelNext = document.getElementById('reelNext');
-    const autoRotateToggle = document.getElementById('autoRotateToggle');
-    const autoRotateLabel = document.getElementById('autoRotateLabel');
-
-    let autoRotateEnabled = true;
-    let userPausedReel = false;
-    let anyUnmuted = false;
-    let reelInteractTimer = null;
-
-    function pauseBriefly() {
-      userPausedReel = true;
-      clearTimeout(reelInteractTimer);
-      reelInteractTimer = setTimeout(() => { userPausedReel = false; }, 3200);
-    }
-
-    function scrollReels(dir) {
-      pauseBriefly();
-      const card = reelsRail.querySelector('.reel-card');
-      const step = card ? card.getBoundingClientRect().width + 18 : 300;
-      reelsRail.scrollBy({ left: dir * step, behavior: 'smooth' });
-    }
-    reelPrev.addEventListener('click', () => scrollReels(-1));
-    reelNext.addEventListener('click', () => scrollReels(1));
-
-    autoRotateToggle.addEventListener('click', () => {
-      autoRotateEnabled = !autoRotateEnabled;
-      autoRotateToggle.dataset.running = String(autoRotateEnabled);
-      autoRotateToggle.setAttribute('aria-pressed', String(autoRotateEnabled));
-      autoRotateLabel.textContent = autoRotateEnabled ? 'Auto-Rotate: ON' : 'Auto-Rotate: PAUSED';
-    });
-
-    reelsRail.addEventListener('pointerdown', pauseBriefly, { passive: true });
-    reelsRail.addEventListener('touchstart', pauseBriefly, { passive: true });
-    reelsRail.addEventListener('mouseenter', () => { userPausedReel = true; });
-    reelsRail.addEventListener('mouseleave', () => { userPausedReel = false; });
-
-    let lastReelTs = performance.now();
-    function autoRotateStep(now) {
-      const dt = Math.min(0.05, (now - lastReelTs) / 1000);
-      lastReelTs = now;
-      if (autoRotateEnabled && !userPausedReel && !anyUnmuted) {
-        const maxScroll = reelsRail.scrollWidth - reelsRail.clientWidth;
-        if (maxScroll > 10) {
-          reelsRail.scrollLeft += 42 * dt;
-          if (reelsRail.scrollLeft >= maxScroll - 2) {
-            reelsRail.scrollLeft = 0;
-          }
-        }
-      }
-      requestAnimationFrame(autoRotateStep);
-    }
-    requestAnimationFrame(autoRotateStep);
-
-    const reelCards = document.querySelectorAll('.reel-card');
-    function setCardMuted(card, muted) {
-      const video = card.querySelector('.reel-video');
-      const btn = card.querySelector('.mute-btn');
-      const label = btn.querySelector('.mute-label');
-      video.muted = muted;
-      btn.dataset.muted = String(muted);
-      btn.setAttribute('aria-pressed', String(!muted));
-      label.textContent = muted ? 'Muted' : 'Sound On';
-      if (!muted) video.play().catch(() => {});
-    }
-
-    reelCards.forEach(card => {
-      const video = card.querySelector('.reel-video');
-      const btn = card.querySelector('.mute-btn');
-      video.loop = true;
-      video.muted = true;
-      video.play().catch(() => {});
-
-      btn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const currentlyMuted = video.muted;
-        if (currentlyMuted) {
-          reelCards.forEach(other => { if (other !== card) setCardMuted(other, true); });
-          setCardMuted(card, false);
-          anyUnmuted = true;
-        } else {
-          setCardMuted(card, true);
-          anyUnmuted = false;
-        }
-      });
-
-      video.addEventListener('click', () => {
-        pauseBriefly();
-        if (video.paused) video.play().catch(() => {});
-        else video.pause();
-      });
-    });
-
-    // ================= 3. VEKTOR LAB WEBGL CURVED-GALLERY DESIGNS HUB =================
+    // ================= 2. VEKTOR LAB WEBGL CURVED-GALLERY DESIGNS HUB =================
     (function initVektorLab() {
-      const DESIGNS = [{"code": "NEW DROP", "title": "New Drop \u2014 Striped Polo Editorial", "desc": "Clean studio apparel drop visual pairing bold crimson display typography with a suspended orange-and-cream striped rugby polo on warm alabaster.", "img": "/assets/images/design-13.952159fb72.webp"}, {"code": "ARYAN 08", "title": "Aryan (08) \u2014 A Man of Beautiful Unrest", "desc": "High-contrast crimson and monochrome editorial portrait poster crafted in Bettiah, Bihar with towering condensed typography and magenta accent band.", "img": "/assets/images/design-14.3cbe193d95.webp"}, {"code": "UTD FC!", "title": "United FC! \u2014 Football Editorial Poster", "desc": "Expressive crimson script lockup and vibrant sports photography celebrating matchday energy and brotherhood in FC Barcelona colors.", "img": "/assets/images/design-15.a5a1d591ab.webp"}, {"code": "BROSKI'S", "title": "The Broski's \u2014 The Bro's United Presents", "desc": "Cinematic editorial poster layering monumental crimson display typography behind dual-subject foreground framing.", "img": "/assets/images/design-16.de78f667db.webp"}, {"code": "STUDIO INV", "title": "Studio \u2014 Studio Inauguration Invite", "desc": "Luxury ceremonial invitation featuring a burgundy satin ribbon, golden shears, and custom architectural sketch of Automotive Studio.", "img": "/assets/images/design-17.5d3c3a4eaf.webp"}, {"code": "STUDIO BLK", "title": "Studio \u2014 Grand Inauguration (Obsidian)", "desc": "Pitch-black automotive launch poster spotlighting a sleek hypercar silhouette, glowing LED signature, and razor-thin crimson vertical axis.", "img": "/assets/images/design-18.9580a31548.webp"}, {"code": "STUDIO WAX", "title": "Studio \u2014 Grand Inauguration (Alabaster)", "desc": "Editorial luxury invitation pairing textured cream stock, embossed 121 burgundy wax seal, and classic italic serif typography for Bettiah's new automotive studio.", "img": "/assets/images/design-19.0515260d67.webp"}, {"code": "STUDIO CRD", "title": "Studio Studio \u2014 F1 Flame Business Card", "desc": "Front-and-back F1-inspired visiting card for Studio Studio featuring flame graphics, service iconography, and scannable QR code.", "img": "/assets/images/design-20.793d2de0a9.webp"}];
+      const DESIGNS = [{"code": "NEW DROP", "title": "New Drop \u2014 Striped Polo Editorial", "desc": "Clean studio apparel drop visual pairing bold crimson display typography with a suspended orange-and-cream striped rugby polo on warm alabaster.", "img": "/assets/images/design-13.952159fb72.webp"}, {"code": "ARYAN 08", "title": "Aryan (08) \u2014 A Man of Beautiful Unrest", "desc": "High-contrast crimson and monochrome editorial portrait poster crafted in Bettiah, Bihar with towering condensed typography and magenta accent band.", "img": "/assets/images/design-14.3cbe193d95.webp"}, {"code": "UTD FC!", "title": "United FC! \u2014 Football Editorial Poster", "desc": "Expressive crimson script lockup and vibrant sports photography celebrating matchday energy and brotherhood in FC Barcelona colors.", "img": "/assets/images/design-15.a5a1d591ab.webp"}, {"code": "BROSKI'S", "title": "The Broski's \u2014 The Bro's United Presents", "desc": "Cinematic editorial poster layering monumental crimson display typography behind dual-subject foreground framing.", "img": "/assets/images/design-16.de78f667db.webp"}, {"code": "STUDIO INV", "title": "Studio \u2014 Studio Inauguration Invite", "desc": "Luxury ceremonial invitation featuring a burgundy satin ribbon, golden shears, and custom architectural sketch of the studio.", "img": "/assets/images/design-17.5d3c3a4eaf.webp"}, {"code": "STUDIO BLK", "title": "Studio \u2014 Grand Inauguration (Obsidian)", "desc": "Pitch-black automotive launch poster spotlighting a sleek hypercar silhouette, glowing LED signature, and razor-thin crimson vertical axis.", "img": "/assets/images/design-18.9580a31548.webp"}, {"code": "STUDIO WAX", "title": "Studio \u2014 Grand Inauguration (Alabaster)", "desc": "Editorial luxury invitation pairing textured cream stock, embossed burgundy wax seal, and classic italic serif typography for Bettiah's new automotive studio.", "img": "/assets/images/design-19.0515260d67.webp"}, {"code": "STUDIO CRD", "title": "Studio \u2014 F1 Flame Business Card", "desc": "Front-and-back F1-inspired visiting card for Studio featuring flame graphics, service iconography, and scannable QR code.", "img": "/assets/images/design-20.793d2de0a9.webp"}];
       window.__4WM_DESIGNS = DESIGNS;
       const section = document.getElementById('designs-lab');
       const canvas = document.getElementById('vlCanvas');
@@ -817,18 +722,7 @@
       }
     })();
 
-    // ================= 4. CASE STUDY TABS & BRIEF BUILDER =================
-    const caseTabs = document.querySelectorAll('.campaign-tab');
-    const casePanels = document.querySelectorAll('.campaign-panel');
-    caseTabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        const target = tab.dataset.case;
-        caseTabs.forEach(t => t.classList.remove('active'));
-        tab.classList.add('active');
-        casePanels.forEach(p => p.classList.toggle('active', p.dataset.panel === target));
-      });
-    });
-
+    // ================= 3. BRIEF BUILDER =================
     const filterPills = document.querySelectorAll('.filter-pill[data-filter]');
     const serviceRows = document.querySelectorAll('.service-row');
     const briefChips = document.getElementById('briefChips');
@@ -1362,10 +1256,10 @@ gaugeSVG(100, 'Best Practices', 'Zero Bloat · Clean DOM') +
 '<div class="ar-chips" role="group"><button type="button" class="ar-chip is-active" data-ar-filter="all">All (4)</button><button type="button" class="ar-chip" data-ar-filter="web">Web</button><button type="button" class="ar-chip" data-ar-filter="seo">SEO / AEO</button><button type="button" class="ar-chip" data-ar-filter="nfc">Flipbook &amp; QR</button></div>' +
 '</div>' +
 '<div class="ar-bento-12">' +
-'<article class="ar-card ar-b-wide m-spot m-spot-border" data-ar-cat="web seo nfc"><div class="ar-card-top"><span>01 // WEB ARCHITECTURE</span><span style="color:#86EFAC;">PROD · LIVE</span></div><h3>STUDIO &amp; 4 Wing Men Studio</h3><p>11-service interactive automotive detailing storefront &amp; agency flagship engineered for sub-second paint, Finish Studio flows, and instant WhatsApp conversion.</p><div class="ar-spec-pills"><span>11 Detailing Flows</span><span>7-Section Site</span><span>SPA Hash Router</span><span>4WM Studio</span></div></article>' +
+'<article class="ar-card ar-b-wide m-spot m-spot-border" data-ar-cat="web seo nfc"><div class="ar-card-top"><span>01 // WEB ARCHITECTURE</span><span style="color:#86EFAC;">PROD · LIVE</span></div><h3>Automotive Studio &amp; 4 Wing Men Flagship</h3><p>11-service interactive automotive detailing storefront &amp; agency flagship engineered for sub-second paint, Finish Studio flows, and instant WhatsApp conversion.</p><div class="ar-spec-pills"><span>11 Detailing Flows</span><span>7-Section Site</span><span>SPA Hash Router</span><span>4WM Studio</span></div></article>' +
 '<article class="ar-card ar-b-narrow m-spot m-spot-border" data-ar-cat="seo"><div class="ar-card-top"><span>02 // LOCAL SEO · GEO · AEO</span><span>GBP + SCHEMA</span></div><h3>Discovery &amp; AI Answer Engine</h3><p>Google Business Profile velocity, JSON-LD local schema, and AI-overview citation architecture.</p><div class="ar-spark"><svg viewBox="0 0 180 42" fill="none" aria-hidden="true"><path d="M2 37 L26 33 L50 35 L74 24 L98 25 L122 15 L146 11 L178 3" stroke="#4F6BFF" stroke-width="2" stroke-linecap="round"/><path d="M2 37 L26 33 L50 35 L74 24 L98 25 L122 15 L146 11 L178 3 V42 H2 Z" fill="rgba(79,107,255,0.18)"/></svg><div class="ar-spark-row"><span><b>GBP</b> Map Pack</span><span><b>AEO</b> JSON-LD</span><span><b>GEO</b> Entity Graph</span></div></div></article>' +
 '<article class="ar-card ar-b-narrow m-spot m-spot-border" data-ar-cat="nfc"><div class="ar-card-top"><span>03 // 3D DIGITAL FLIPBOOK</span><span>BRINDAVANWALA</span></div><h3>Brindavanwala 3D Flipbook</h3><p>Zero-app, tactile 3D page-turn restaurant menu built for instant mobile QR scanning.</p><button type="button" class="ar-mini-book" id="arMiniBook" aria-label="Flip Brindavanwala mini catalog"><span class="ar-mb-base"><span>SPREAD 02 // MENU</span><small style="color:#7D95FF;">BRINDAVANWALA PURE VEG</small></span><span class="ar-mb-leaf"><span>COVER 01 // 3D BOOK</span><small>CLICK TO FLIP ↻</small></span></button></article>' +
-'<article class="ar-card ar-b-wide m-spot m-spot-border" data-ar-cat="web nfc"><div class="ar-card-top"><span>04 // LIVE QR PORTAL + AI WORKFLOW</span><span style="color:#86EFAC;">FITNESS FITNESS CLUB</span></div><h3>QR Feedback Portal &amp; AI Triage</h3><p>Floor-mounted QR web portal capturing member complaints and routing AI-classified summaries straight to management.</p><div class="ar-qr-pipe"><div class="ar-qr-steps"><span class="ar-qr-st is-done" data-qr-st="0">01 QR Scan</span><span>→</span><span class="ar-qr-st" data-qr-st="1">02 AI Classify</span><span>→</span><span class="ar-qr-st" data-qr-st="2">03 Owner Alert</span></div><button type="button" class="ar-qr-run" id="arQrRun">Test Dispatch</button></div><div class="ar-qr-log" id="arQrLog">LOG: Portal active · Tap "Test Dispatch" to simulate floor QR scan.</div></article>' +
+'<article class="ar-card ar-b-wide m-spot m-spot-border" data-ar-cat="web nfc"><div class="ar-card-top"><span>04 // LIVE QR PORTAL + AI WORKFLOW</span><span style="color:#86EFAC;">FITNESS CLUB</span></div><h3>QR Feedback Portal &amp; AI Triage</h3><p>Floor-mounted QR web portal capturing member complaints and routing AI-classified summaries straight to management.</p><div class="ar-qr-pipe"><div class="ar-qr-steps"><span class="ar-qr-st is-done" data-qr-st="0">01 QR Scan</span><span>→</span><span class="ar-qr-st" data-qr-st="1">02 AI Classify</span><span>→</span><span class="ar-qr-st" data-qr-st="2">03 Owner Alert</span></div><button type="button" class="ar-qr-run" id="arQrRun">Test Dispatch</button></div><div class="ar-qr-log" id="arQrLog">LOG: Portal active · Tap "Test Dispatch" to simulate floor QR scan.</div></article>' +
 '</div>' +
 '<div class="m-dock"><span class="m-dock-item">' + svgIcon('codeMark') + ' Next.js</span><span class="m-dock-item">' + svgIcon('codeMark') + ' React</span><span class="m-dock-item">' + svgIcon('codeMark') + ' TypeScript</span><span class="m-dock-item">' + svgIcon('codeMark') + ' Tailwind CSS</span><span class="m-dock-item">' + svgIcon('globe') + ' Cloudflare</span><span class="m-dock-item">' + svgIcon('terminal') + ' Vercel</span><span class="m-dock-item">' + svgIcon('cpu') + ' Supabase</span></div>' +
 '</div>' +
@@ -1435,7 +1329,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('ayush') +
 '<svg viewBox="0 0 1440 72" preserveAspectRatio="none">' +
 '<defs><path id="ayCurvePath" d="M -80,54 Q 720,4 1520,54" /></defs>' +
 '<text fill="rgba(245,241,232,0.58)" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="4">' +
-'<textPath id="ayCurveText" href="#ayCurvePath" startOffset="0%">POSTER SYSTEMS ✦ REELS HOOKS ✦ STUDIO ✦ FITNESS FITNESS ✦ F&B ✦ STREETWEAR DROPS ✦ PRINT &amp; MERCH ✦ 4 WING MEN DESIGNS LAB ✦ POSTER SYSTEMS ✦ REELS HOOKS ✦ STUDIO ✦</textPath>' +
+'<textPath id="ayCurveText" href="#ayCurvePath" startOffset="0%">POSTER SYSTEMS ✦ REELS HOOKS ✦ STUDIO ✦ FITNESS ✦ F&B ✦ STREETWEAR DROPS ✦ PRINT &amp; MERCH ✦ 4 WING MEN DESIGNS LAB ✦ POSTER SYSTEMS ✦ REELS HOOKS ✦</textPath>' +
 '</text>' +
 '</svg>' +
 '</div>' +
@@ -1509,12 +1403,12 @@ Array.from({ length: 15 }, (_, i) => '<span class="ay-rpm-led" data-led="' + i +
 '<span>TIMING TOWER // DESIGNS LAB</span><span>S1 · S2 · S3</span>' +
 '</div>' +
 '<div class="ay-f1-tower" id="ayF1Tower">' +
-'<div class="ay-f1-row is-active" data-f1-lap="0"><strong style="color:#E63B2E;">P1</strong><span>STUDIO F1</span><span class="ay-tyre-dot" style="color:#EF4444;width:20px;height:20px;">S</span><span class="ay-sec-pill p">0.8s</span><span class="ay-sec-pill p">98%</span><span class="ay-sec-pill g">CMYK</span></div>' +
+'<div class="ay-f1-row is-active" data-f1-lap="0"><strong style="color:#E63B2E;">P1</strong><span>F1 CARD</span><span class="ay-tyre-dot" style="color:#EF4444;width:20px;height:20px;">S</span><span class="ay-sec-pill p">0.8s</span><span class="ay-sec-pill p">98%</span><span class="ay-sec-pill g">CMYK</span></div>' +
 '<div class="ay-f1-row" data-f1-lap="1"><strong>P2</strong><span>NEW DROP</span><span class="ay-tyre-dot" style="color:#EF4444;width:20px;height:20px;">S</span><span class="ay-sec-pill p">0.9s</span><span class="ay-sec-pill g">94%</span><span class="ay-sec-pill g">4:5</span></div>' +
 '<div class="ay-f1-row" data-f1-lap="2"><strong>P3</strong><span>UTD FC!</span><span class="ay-tyre-dot" style="color:#FACC15;width:20px;height:20px;">M</span><span class="ay-sec-pill g">1.1s</span><span class="ay-sec-pill p">96%</span><span class="ay-sec-pill y">GRID</span></div>' +
 '<div class="ay-f1-row" data-f1-lap="3"><strong>P4</strong><span>ARYAN 08</span><span class="ay-tyre-dot" style="color:#F5F1E8;width:20px;height:20px;">H</span><span class="ay-sec-pill g">1.2s</span><span class="ay-sec-pill g">92%</span><span class="ay-sec-pill p">PRINT</span></div>' +
 '</div>' +
-'<div class="ay-f1-radio" id="ayF1Radio">PIT RADIO → AYUSH: STUDIO F1 card locked on Soft compound — maximum red-on-obsidian contrast for instant 0.8s focal grab.</div>' +
+'<div class="ay-f1-radio" id="ayF1Radio">PIT RADIO → AYUSH: F1 card locked on Soft compound — maximum red-on-obsidian contrast for instant 0.8s focal grab.</div>' +
 '</div>' +
 '</div>' +
 '</div>' +
@@ -1554,8 +1448,8 @@ Array.from({ length: 15 }, (_, i) => '<span class="ay-rpm-led" data-led="' + i +
 function buildAmritHTML(media) {
 const waveBars = Array.from({ length: 32 }, (_, i) => '<span class="sd-wave-bar" style="--i:' + i + ';--h:' + (0.28 + Math.abs(Math.sin(i * 0.65)) * 0.72).toFixed(2) + '"></span>').join('');
 const reels = media.reels.length ? media.reels : [
-{ id: 0, src: '', title: 'STUDIO PPF Showcase', tag: 'AUTOMOTIVE REEL' },
-{ id: 1, src: '', title: 'FITNESS GTA VI Launch', tag: 'AI + MOTION EDIT' },
+{ id: 0, src: '', title: 'Automotive PPF Showcase', tag: 'AUTOMOTIVE REEL' },
+{ id: 1, src: '', title: 'GTA VI Launch Edit', tag: 'AI + MOTION EDIT' },
 { id: 2, src: '', title: 'F&B Story', tag: 'F&B CINEMATIC' },
 { id: 3, src: '', title: 'Beauty Campus Cut', tag: 'BEAUTY EDITORIAL' }
 ];
@@ -1609,7 +1503,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('amrit') +
 '<div class="sd-axis-grid">' +
 '<article class="sd-pace-card m-spot m-spot-border"><span>00:00 — 00:02 // PATTERN INTERRUPT</span><h3>Visual &amp; Motion Hook Lock</h3><p>Immediate camera movement, kinetic typography, or contrast shift on frame 1 so viewers never swipe past the opening beat.</p></article>' +
 '<article class="sd-pace-card m-spot m-spot-border"><span>00:02 — 00:08 // MICRO-CUT CADENCE</span><h3>Beat-Synced J &amp; L Cuts</h3><p>Audio leads picture by 4–6 frames to keep narrative momentum invisible while cutting dead air to zero.</p></article>' +
-'<article class="sd-pace-card m-spot m-spot-border"><span>00:08 — 00:20 // SOUND DESIGN</span><h3>Layered Risers, Whooshes &amp; Foley</h3><p>Tactile sub-hits, engine revs (STUDIO), gym iron clanks (FITNESS), and sizzle foley (F&B) that make edits feel physical.</p></article>' +
+'<article class="sd-pace-card m-spot m-spot-border"><span>00:08 — 00:20 // SOUND DESIGN</span><h3>Layered Risers, Whooshes &amp; Foley</h3><p>Tactile sub-hits, engine revs (automotive), gym iron clanks (fitness), and sizzle foley (F&B) that make edits feel physical.</p></article>' +
 '<article class="sd-pace-card m-spot m-spot-border"><span>00:20+ // LOOP ENGINEERING</span><h3>Color LUT Polish &amp; Seamless Loop</h3><p>Consistent cinema grade paired with a rhythmic audio/visual bridge back to frame 1 to boost replays and watch time.</p></article>' +
 '</div>' +
 '</div></section>' +
@@ -1642,7 +1536,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('satoshi') +
 '</div>' +
 '</div>' +
 '<div class="zd-portrait m-reveal">' +
-'<img src="' + media.portraits.satoshi + '" alt="Satoshi — Business Strategy & Analytics, 4 Wing Men" />' +
+'<img src="' + media.portraits.satoshi + '" alt="Satoshi — Fourth Member, Mascot and AI Operator, 4 Wing Men" />' +
 '<div class="zd-portrait-hud"><div style="display:flex;justify-content:space-between;"><span>EXEC // 4WM-02</span><span style="color:#10B981;">● OPEN</span></div><div style="display:flex;justify-content:space-between;"><span>SATOSHI</span><span>AI OPERATOR · MASCOT</span></div></div>' +
 '</div>' +
 '</div>' +
@@ -1724,7 +1618,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('satoshi') +
 '<span class="zd-badge">SCOPE TELEMETRY</span>' +
 '</div>' +
 '<div class="zd-tabs" style="margin-bottom:14px;">' +
-'<button type="button" class="zd-tab is-active" data-zd-donut="0">Auto (STUDIO)</button>' +
+'<button type="button" class="zd-tab is-active" data-zd-donut="0">Auto (Automotive)</button>' +
 '<button type="button" class="zd-tab" data-zd-donut="1">Gym &amp; Academy</button>' +
 '<button type="button" class="zd-tab" data-zd-donut="2">Local F&amp;B</button>' +
 '</div>' +
@@ -1753,7 +1647,7 @@ return '<div class="m-grain" aria-hidden="true"></div>' + renderNav('satoshi') +
 '<span class="zd-badge">REAL BETTIAH CLIENTS</span>' +
 '</div>' +
 '<div class="zd-matrix-rows" id="zdImpactRows"></div>' +
-'<div class="zd-lever-bar" id="zdImpactProof" style="margin-top:12px;">STUDIO // 6-pg strategy deck, F1 NFC cards, 11-service site, 12 Reels + 2 Ads, direct WhatsApp Quote funnel.</div>' +
+'<div class="zd-lever-bar" id="zdImpactProof" style="margin-top:12px;">AUTOMOTIVE // 6-pg strategy deck, F1 NFC cards, 11-service site, 12 Reels + 2 Ads, direct WhatsApp Quote funnel.</div>' +
 '</article>' +
 '</div>' +
 '</div>' +
@@ -1893,7 +1787,7 @@ qrRun?.addEventListener('click', (e) => {
 fireSparks(e.clientX, e.clientY, '#22C55E');
 const sts = root.querySelectorAll('[data-qr-st]');
 sts.forEach((s, i) => s.classList.toggle('is-done', i === 0));
-if (qrLog) qrLog.textContent = 'LOG: [01] Floor QR scanned (FITNESS Zone B)...';
+if (qrLog) qrLog.textContent = 'LOG: [01] Floor QR scanned (Zone B)...';
 setTimeout(() => { if (sig.aborted) return; sts[1]?.classList.add('is-done'); if (qrLog) qrLog.textContent = 'LOG: [02] AI classified priority: Equipment Maintenance...'; }, 240);
 setTimeout(() => { if (sig.aborted) return; sts[2]?.classList.add('is-done'); if (qrLog) qrLog.textContent = 'LOG: [03] Owner WhatsApp alert dispatched · RESOLVED 0.8s.'; }, 520);
 }, { signal: sig });
@@ -1960,7 +1854,7 @@ const cmdOutputs = {
 whoami: '> aryan_singh // Tech Officer @ 4 Wing Men (Bettiah, Bihar)\n> role: Custom websites, SEO/GEO/AEO, NFC cards, 3D Flipbooks & AR systems\n> status: SHIPPING · 0 extra WebGL contexts',
 stack: '> frontend: Next.js, React, TypeScript, Tailwind, Three.js, Canvas 2D\n> infra: Cloudflare, Vercel, Supabase · single-file zero-bundler capability',
 seo: '> seo_protocol: Google Business Profile + Local Schema + GEO/AEO entity signals\n> goal: Rank in Google Maps & AI search answers (ChatGPT / Perplexity)',
-nfc: '> hardware: F1-style NFC tap cards & review standees (STUDIO)\n> interactive: Browser-native 3D menus & QR portals (FITNESS, Brindavanwala)',
+nfc: '> hardware: F1-style NFC tap cards & review standees\n> interactive: Browser-native 3D menus & QR portals',
 help: '> commands: whoami | stack | seo | nfc | inspect web | inspect seo | inspect nfc | clear'
 };
 function execCli(raw) {
@@ -2158,7 +2052,7 @@ fireSparks(e.clientX, e.clientY, '#E63B2E');
 }, { signal: sig });
 });
 const lapData = [
-{ tyre: 'soft', msg: 'PIT RADIO → AYUSH: STUDIO F1 card locked on Soft compound — maximum red-on-obsidian contrast for instant 0.8s focal grab.' },
+{ tyre: 'soft', msg: 'PIT RADIO → AYUSH: F1 card locked on Soft compound — maximum red-on-obsidian contrast for instant 0.8s focal grab.' },
 { tyre: 'soft', msg: 'PIT RADIO → AYUSH: NEW DROP poster hitting Purple S1 — editorial polo crop stops feed scroll in under 0.9s.' },
 { tyre: 'med',  msg: 'PIT RADIO → AYUSH: UTD FC! running Medium compound — high-energy matchday typography with Purple S2 retention.' },
 { tyre: 'hard', msg: 'PIT RADIO → AYUSH: ARYAN 08 on Hard compound — monochrome print-press tonal depth built for long-term brand recall.' }
@@ -2406,13 +2300,13 @@ const funnelData = [
 { lbl: '04 In-Store Visit', pct: 6, w: 130, col: '#D4AF37', fix: 'FIX // Clear weekend offer hooks turning digital discovery into table footfall.' }
 ],
 [
-{ lbl: '01 Targeted Reach', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // High-gloss PPF & ceramic Reels filtered for local car owners (STUDIO).' },
+{ lbl: '01 Targeted Reach', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // High-gloss PPF & ceramic Reels filtered for local car owners.' },
 { lbl: '02 Service Page Visit', pct: 24, w: 250, col: '#3B5BFF', fix: 'FIX // 11-service tiered landing page clarifies pricing & builds studio authority.' },
 { lbl: '03 WhatsApp Quote', pct: 9, w: 170, col: '#8C84D9', fix: 'FIX // 1-tap structured WhatsApp brief eliminates inquiry friction.' },
 { lbl: '04 Bay Booking', pct: 3.5, w: 120, col: '#D4AF37', fix: 'FIX // Same-day founder callback & transparent PPF inspection checklist.' }
 ],
 [
-{ lbl: '01 Local Discovery', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // Viral GTA VI-styled launch film + 12-Reel monthly engine (FITNESS / Beauty).' },
+{ lbl: '01 Local Discovery', pct: 100, w: 420, col: '#1B3BF5', fix: 'FIX // Viral GTA VI-styled launch film + 12-Reel monthly engine (fitness / beauty).' },
 { lbl: '02 Playbook Read', pct: 31, w: 270, col: '#3B5BFF', fix: 'FIX // 8-page interactive brand playbook builds instant category differentiation.' },
 { lbl: '03 Inquiry / Walk-In', pct: 12, w: 185, col: '#8C84D9', fix: 'FIX // Structured Meta lead-gen ads + direct WhatsApp trial pass.' },
 { lbl: '04 Enrollment', pct: 5, w: 128, col: '#D4AF37', fix: 'FIX // Live QR member feedback loop strengthens retention & referrals.' }
@@ -2526,8 +2420,8 @@ renderArea(btn.getAttribute('data-zd-vel'));
 }, { signal: sig });
 });
 const matrixData = [
-{ name: 'Automotive Detailing', tag: 'AUTOMOTIVE', scores: [95, 90, 95, 90], proof: 'STUDIO // 6-pg strategy deck, F1 NFC cards, 11-service site, 12 Reels + 2 Ads, direct WhatsApp Quote funnel.' },
-{ name: 'Fitness Club', tag: 'FITNESS', scores: [90, 95, 65, 90], proof: 'FITNESS FITNESS // 8-pg interactive brand playbook, GTA VI launch commercial, live QR complaint & feedback portal.' },
+{ name: 'Automotive Detailing', tag: 'AUTOMOTIVE', scores: [95, 90, 95, 90], proof: 'AUTOMOTIVE // 6-pg strategy deck, F1 NFC cards, 11-service site, 12 Reels + 2 Ads, direct WhatsApp Quote funnel.' },
+{ name: 'Fitness Club', tag: 'FITNESS', scores: [90, 95, 65, 90], proof: 'FITNESS // 8-pg interactive brand playbook, GTA VI launch commercial, live QR complaint & feedback portal.' },
 { name: 'F&B Cafe', tag: 'F&B', scores: [80, 90, 20, 65], proof: 'F&B // 7-pg brand deck, 4-pillar 12-Reel strategy, AI dish commercials (Web/SEO intentionally deferred for Reels-first footfall).' },
 { name: 'Brindavanwala Pure Veg', tag: 'HOSPITALITY', scores: [85, 55, 75, 85], proof: 'BRINDAVANWALA // Editorial menu transformed into a live hosted interactive 3D digital flipbook + Maps presence.' }
 ];

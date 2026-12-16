@@ -1,0 +1,29 @@
+# CodeRabbit configuration for 4 Wing Men website
+# Install the CodeRabbit GitHub App to activate automated reviews:
+# https://github.com/apps/coderabbitai
+language: en-US
+reviews:
+  profile: assertive
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_filters:
+    - "!assets/**"
+  path_instructions:
+    - path: "js/**"
+      instructions: >
+        Flag null DOM references: every getElementById/querySelector target
+        must exist in index.html or be generated before use. A single
+        unguarded addEventListener on null kills all portfolios/suites.
+        Flag references to removed members (Saad, Zaid) or former clients.
+    - path: "index.html"
+      instructions: >
+        Check hash routes (#/aryan, #/ayush, #/amrit, #/satoshi), anchor ids,
+        SEO meta/schema consistency, and broken image sources.
+chat:
+  auto_reply: true
