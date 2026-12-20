@@ -28,5 +28,15 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/assets/og-4wingmen.jpg",
+      "destination": "https://4wingmen-assets.vercel.app/assets/og-4wingmen.jpg"
+    },
+    {
+      "source": "/assets/favicon.png",
+      "destination": "https://4wingmen-assets.vercel.app/assets/favicon.png"
+    }
   ]
 }
